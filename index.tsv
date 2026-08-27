@@ -1,0 +1,965 @@
+82f4f27c9760d94c2ebe30c4b3efdc8a	secret	A powerful command-line utility that combines ripgrep (rg) and fzf for	README.md;fzfgrep.gif;fzgrep.zsh
+2008360	public	A reverse-proxy for CouchDB written in Node.js	proxy.js
+c6422dea9ec966a8c62eed4fb5ac12f7	secret	Absurd Team	README.md
+223f22060fa28821df5c4e6ae974cc0f	secret	ADS Error Log	ads_error.log
+006aa53d2a8e984b891f	secret	Advanced Architecture Chart Using Dot/Graphviz	architecture2.dot
+7749291	public	Advanced Architecture Chart Using Dot/Graphviz Output SVG	architecture2.svg
+c625a2a4c8cdb58619ff8a6358382ac7	secret	AIAD: using AI as a thinking and decision system, not just code autocomplete.	PRISTUP.md;README.md
+06c63a76edb5ceaac8fee1838b5bdf4f	secret	Alaigned To Do	TODO.md
+942952630a34be048526d51dcc68559f	secret	Alžběta Musilová - Prismatic Platform Level 7 Due Diligence	ALZBETA_MUSILOVA_DD_LEVEL7.md
+7cac57798d4adbab8570355a0f7350a8	secret	Analysis	CRYSTAL_CLEAR_ANALYTICA.md;INTERSECTION_OF_TECHNOLOGY_AND_HUMANITY.md;JAK_VYHRAT_NOBELOVKU.md;JOSEF_MASIN.md;JOY_NENI_JEN_DOPAMIN.md;LINE_PREKVAPENI.md;O_PSECH_A_LIDECH.md;STREAMLINED_ARCHITECTURE.md;TENTO_SVET.md;THE_POWER_OF_DATA.md;VSECHNY_CESTY.md;gistfile1.txt
+4dbee6d7f3518cb0d44b6cff767727df	secret	Analyza Fenomenalniho Uspechu	ANSWER_01.md;ANSWER_02.md;ANSWER_03.md;ANSWER_04.md;ANSWER_05.md;ANSWER_06.md;ANSWER_07.md
+46d7248c37a8c469c4afbe20bab548ce	secret	Andrej Babis - AI Discredit	AB.md;emails.csv;transactions.csv
+85bf08ac2e0a09c11583	public	apollo-fat-box packer.io ubuntu installer preseed config	preseed.pkg
+7748458	public	Architecture in Graphviz	architecture.dot
+bfb62ff30f3acf68230f2d368f92abe2	secret	Atomic Fedora Host - Troubleshooting	basic-log.txt;mdstat.txt;systemd-analyze-blame.log
+5f31da4f4794998b1370b9437c8ee64c	secret	Auth	auth.go;o1solana.go;sign.go
+aa0d922b77b88f4283f1	secret	Backup before revert to working version	stub.rb
+12b6b3c6b59b9b3bf8b1722f42262166	secret	BIO - LinkedIN	chatgpt-1.md;chatgpt-2.md;chatgpt-3.md;chatgpt-4.md;chatgpt-5.md;claude-v1.md;claude-v2.md
+b8fc61fa2d8bc5b8f9748d1882589aa0	secret	Biomanipulation	ARTICLE.md;ARTICLE_00.md;PART_00.md;PART_01.md;PART_02.md;PART_03.md;PART_04.md;PART_05.md;PART_06.md;PART_07.md;PART_08.md;PART_09.md;PART_10.md;PART_11.md;PART_12.md;PART_13.md;PART_14.md;PART_15.md;PART_16.md;PART_17.md;PART_17_FB_01.md;PART_17_FB_02.md;PART_99.md
+788a68a57134e72b90d3	secret	Bit refactored login func	AccountController.cs
+f24c0b97d80b3a2a4e66cb0d36abbdc5	secret	Blesk VS Korczis	ABOUT.md;ANNO.md;PERSON_BLESK.md;PERSON_KORCZIS.md;REPORT_BLESK.md;REPORT_KORCZIS.md;SUMMARY.md
+96b45f272a60440f4e2d3f8f3a0dc63b	secret	BlockCollider Miner SystemD Service	INSTALL.md;bcnode-miner.service
+ec133abaf3338753f05ee4b6337b3bdf	secret	Bomber	BOMBER_AI_1.md;israli.md
+2244dca4786553ecefd00322ac191610	secret	Brutální Sig Nihl report dnešních commitů — chirurgické řezy do těla projektu, dokumentace sešita železnou nití řádu.	ACME_REPORT.md;README.md;REPORT_00.md;REPORT_01.md;REPORT_03.md
+733a7ab6de7a7d5fcfcbdb68af3bb4cd	secret	Build Solana Crash	build-log.txt
+8284614	public	C# console program for benchmark various types of function invocation	CsCallBenchmark.cs
+86cd68d33ebcde84af3a	public	Card Trick - 673 King Street - Card Order	README.md;order-column.txt;order-row.txt
+1acd5d05b768f75e9c9eb6dbabf8ed3a	secret	Cermat	cermat.md
+f3645423042e993891ad7a5fcecf9b2c	secret	Chabo Twitter App - Secrets	.env.sh;README.md
+b37d36674bba720538d2497b80ae7240	secret	CHARA,md	CH1.md;CH2.md
+a687bfb638c3855aab4d10a8e4581ba6	secret	ChatGPT: Tomas Korcak Vyjednavc	README.md;SILENT_ECHO.md;SILENT_NEMESIS.md
+57fbdb3647f61b497bae	secret	Client json sample	client.json
+c6d09e5c2fe06e52f0c6c3488c4d1ded	secret	Co byl Crisstal	CRISSTAL.md;README.md;WHO.md
+0c677486750be03b943d3a2c7c50d596	public	Co si mysli PRISMATIC o Andrej Babis VS Trust Fonds	AB_01.md;AB_02.md;AB_03.md;AB_04.md;AB_05.md;DUE_DILIGENCE.md;README.md;RIZIKA.md;SCENARIOS.md;SHRNUTI.md
+3fbbd0e6df61b661d4ee7f0200e8ddf2	secret	Comtesse	ABOUT_ARCHITECTURE.md;DESCRIPTION.md;README.md;README.mmd;example-001-message.txt;example-001-result.md;example-001.diff
+24594cfbe813621c5e39e75f274e91e3	secret	Config File - ~/.microcrawler/config.json	config.json
+02fa90f9a472e2fbc1fcc0492fca9249	secret	Configuration file for microcrawler	config.json
+7675008	public	Configuration of HTTPS thescratch.io	nginx.conf
+2c7de8f462eb8f838cfd	secret	Connect to staging, print domain users	connect-to-staging-print-users-in-domain.rb;output.txt
+8ebb68961f6b1e5a697cf16a74a384dd	secret	Convert to Apple TV format	convert.sh
+df9be3ac8288921e6544	secret	CoreOS - Laptop configuration	cloud-config;setup-docker-env.bash
+453e2384195d4096d4622f0abc13cc24	secret	Couple of useful scripts	.gitignore;config-local.json;config.json;docker-compose.yml;prometheus.yml;run-grafana.sh;run-mesh-local.sh;run-mesh.sh;run-peer1.sh;run-peer2.sh;run-peer3.sh;run-prometheus.sh;run-rendezvous.sh
+dc8c2904aa6a0a41c310f68dcdaef7d9	secret	Crystal Clear Analytica - Bullshit Detector	ELEVATOR_PITCH.md
+7451653	public	CSS History knocker See: http://jeremiahgrossman.blogspot.cz/2006/08/i-know-where-youve-been.html	css-knock.js
+8674987	public	czech accented characters mappings for solr	accent_mapping.txt
+c5db7a6f03864d69a15a	secret	Deferred scrapped of teamtreehouse	defferedTemTreeHouseScrapper.js
+8507467	public	Deferred wrapper of cherio request	deferredRequest.js
+db3633d25c3f275be6ee5cdad7e223b2	secret	Destroy	DESTROY_01.md;DESTROY_02.md;DESTROY_03.md;DESTROY_04.md;DESTROY_05.md;DESTROY_06.md;DESTROY_07.md;DESTROY_08.md;DESTROY_09.md;DESTROY_10.md;DESTROY_11.md;DESTROY_12.md;DESTROY_13.md;DESTROY_14.md;DESTROY_15.md;DESTROY_16.md;DESTROY_17.md;DESTROY_18.md;DESTROY_19.md;DESTROY_20.md;DESTROY_21.md;DESTROY_22.md
+7598838	public	Detect Plugins installed in Browser JSFiddle http://jsfiddle.net/enB3B/	getBrowserPlugins.js
+ee9281b5893bd3f71495	secret	Digital Ocean Cloud Config	README.md;coreos-cloud-config.yml;mongo.service
+aa5b4fc575bdc7e18219640fa5a5eb78	secret	Diving Into the Sultry Soundscape of "Karaköy" by Brazilian Girls	KARAKOY.md
+31a27d68618631b085e96f564679ef40	secret	Dlužena Schillerová	Alena-Schillerova.md
+6d0df164386183c28a72668fff94c40b	secret	Dockerfile for Alpine Linux + Python 3.9.5 + Poetry 1.1.7	Dockerfile
+ac104b038cd9568658c3e2446f2a5f19	secret	Domagoj Cuk	PASS_01.md;README.txt
+1a65b22cb10a79c19f38f34e4c26b1db	secret	Dominance - Vit Kalvoda	00_DOMINATION_VIT_KALVODA.md;01_PLAN_VIT_KALVODA.md;02_HOW_TO.md;03_DISCLAIMER.md;04_PLAN.md;05_TRISECKY.md;07_RIBS_ARE_COMMING.md;08_LETS_CRY.md;09_WANT_MORE.md;10_LETS_START_HARD.md;11_FIRST_PART.md;12_SECOND.md;13_LETS_TAKE_A_BREAK.md;14_DISCLAIMER.md;15_SHOW_MUST_GO_ON.md;16_GET_READY.md;17_DISCLAIMER.md;18_AND_NOW.md;19_DISCLAIMER.md;20_ALMOST_THERE.md;21_DISCLAIMER.md;90_DEHUMANISE.md;91_NOT_HUMAN.md;92_LOOPS_AGAIN.md;93_SYMPOSIUM.md;94_SCENARIOS.md;95_MAYBE.md;96_SO.md;97_HERE_WE_GO.md;98_EXAMPLES.md;99_WE.md;99_ZIEL_01.md;99_ZIEL_02.md;99_ZIEL_03.md;99_ZIEL_04.md;99_ZIEL_05.md;99_ZIEL_06.md;99_ZIEL_07.md;99_ZIEL_08.md;gistfile1.txt
+4875f1a9b7e4e3296a555f58b13673c6	secret	Dopis emocí – Otcovi - Sig Nihl – Brutalita bez smíru	DOPIS_EMOCI.md
+801ae40a064dfb228e08ca03b3ce0f9f	secret	Dot Files	.zshrc
+79b798dafa01d217b83f157267074029	secret	DPE Summit Crawler	crawler-v1.js;crawler-v2.js;crawler-v3.js;crawler-v4.js
+b4a38511bb4db0110551baa1a941b829	secret	Due Diligence: Martin Predny + Tomas Predny	CZECH-REGISTRY-FINANCIAL-REPORT.md;FINAL-COMPREHENSIVE-DD-REPORT.md;PASS-1-DATA-COLLECTION.md;PASS-2-PATTERN-ANALYSIS.md;PASS-3-BUSINESS-INTELLIGENCE.md;TIMELINE-AND-EVIDENCE.md;ULTRA-DEEP-CROSS-REFERENCES.md
+d59fb9b691ef24d3d00b828995b0df8a	secret	easy-plugin error	log-nightly-verbose.txt;log-nightly.txt
+ae25d9af557d8c649f29	public	Ember Compiler	gulpfile.js
+3784020	public	Ember.PaginationSupport	pagination_support.js
+ea7288ee35efe1b7a030	public	Encrypted hash	Gemfile;encrypted_hash.rb
+5955cbf7883b43564de4f64db99c4962	secret	ender-output.txt	gistfile1.txt
+918701a95ea28eb31f3f3b717ea56e9b	secret	EPISTEMICKÁ A KOGNITIVNÍ ANIHILACE: KOMPLETNÍ TAXONOMIE	abecedni-rejstrik.md;obsah.md;tematicky-rejstrik.md;vykladovy-slovnik-detailni.md;vykladovy-slovnik.md
+8d96461356fa3698f420cb779e58acda	secret	Erlan & Friends	00_ERLANG_WAS_BORN.md;01_BEAM_VIRTUAL_MACHINES_VARIANTS.md
+9037934f631a6eb2d89f8e341e1410ee	secret	Error When Trying use FFI in lambda	erro.txt;rest.rs
+ad54fe5487652d7357c50bbd3730cb0a	secret	Evangelist okénko: Týdenní osvětové meetingy zaměřené na Elixir, Phoenix a architekturu	PROPOSAL.md
+75f1378cd6a0c18a515c	public	Example file with serialized map - mapoffacts.com	save_load.json
+32bad3a578b012086905428ecb5a02a3	secret	Example how to call C via FFI (inline C)	OUTPUT.md;direct.pl
+73254d56465914d0a1219b4277eade23	secret	Example how to locally test LCM2 implementation	mode-hello-no-params.log;mode-help.log;mode-info.log;mode-release-no-params.log
+14b7203806f71d1b9874	secret	Example MemoQ CSV header	gistfile1.txt
+4789d566361b095f2e73	public	Example of cmd-line output after vagrant up of https://github.com/korczis/apollo-fat-box	vagrant-up-output-example.txt
+7a04cdb5d043eef76c671180d4bd37a6	public	Example of Deferred Calculation	deferred-compute.html
+4652ba888b2c1de6f873	secret	Example of microcrawler usage	microcrawler-example.md
+a19c8b5074047f4c2576	secret	Example of profiling info printed at program exit	example-output-txt
+9950000	public	Example of project listing with ruby gem	project_list.rb
+9951272	public	Example of secure env variable usage (encrypted GD_PROJECT_TOKEN)	.travis.yml
+f2d0ecede1772bed6503c064e4411ce7	secret	Example of world-map execution/usage	log.txt
+2c557318f75140750169	secret	Example of would-like-to-have vagrant implementation	Vagrantfile-ruby
+5b23d9405a02fb41d387	public	example output from https://github.com/worlddb/factbook.ruby	br.json
+dd682a061a2666bb294cb45e9dabd8d0	secret	Example Report	00-EVIDENCE-INDEX.md;00-MASTER-EXECUTION-GUIDE.md;02-corporate-structure-evidence.md;03-FINANCIAL-DATA-COLLECTION-CHECKLIST.md;03-FINANCIAL-EVIDENCE-EXECUTIVE-SUMMARY.md;03-financial-evidence.md;04-PHASE-3-SHAREHOLDER-INVESTIGATION.md;10-COMPLETE-ENTITY-NETWORK.md;11-COMPLETE-SHAREHOLDER-REGISTRY.md;19-BREAKTHROUGH-OR-COMPLETE-OWNERSHIP.md;20-COMPLETE-VERIFICATION-SUMMARY.md;21-PHASE-3-SHAREHOLDER-SEARCH-PLAN.md;BREAKTHROUGH-EXECUTIVE-SUMMARY.md;CROSS-VALIDATION-MATRIX.md;EXECUTION-COMMAND-BRIEF.md;EXECUTIVE-RISK-ASSESSMENT.md;EXECUTIVE-SUMMARY-FINAL.md;EXECUTIVE-SUMMARY.md;EXPANDED-DATA-COLLECTION-PROTOCOL.md;FINAL-COMPREHENSIVE-REPORT.md;FINAL-STATUS-REPORT.md;MANUAL-COLLECTION-GUIDE.md;QUICK-START-MANUAL-COLLECTION.md;README.md;RISK-ASSESSMENT-COMPLETE.md;RISK-MATRIX-VISUAL.md;RISK-SUMMARY-CZ.md;SESSION-SUMMARY-2025-10-01.md;gistfile1.txt
+718ffcf6c82158ad800a	secret	Excel Based Metrics Creator for Karel N. (GD)	Gemfile;karel-metrics.rb
+36bc7dad0968c33c89c2b77c0a3515f2	secret	Exchanges and symbols/pairs	exchanges.json
+f47a0551ea8740d12ea6	secret	Execute ShellCode Via Jscript.NET	shellcode.js
+867ba402a2b78419f565cd3ef57116d7	secret	Fearless Motorsport	INTERVIEW.md;MANIFESTO.md;README.md
+673c564e9a475f74549a1f0cc5d1866c	secret	Fearless Motorsport Prompt	README.md;REPORT_BMW_M3_E36_E46.md;RESPONSE_CLAUDE.md
+e1bee2f040f15cc491e0	secret	Find Facts Script	find_facts.rb
+4579b30fd28caa1f935a	secret	First iteration ...	bit-refactor.txt
+6057201	public	FQL query to get all photos of all friends	gistfile1.txt
+48116832a82afeedfe24baec140e43e7	secret	From attachments to reusable files	concept.md
+1e05ec5bf07dc28efdd2878f02f43542	secret	Fucking Crash in Gauc	client.rs;hello_world.rs;output.txt
+b286b8a8c664ced3c8df307f2d84198d	secret	GD LCM Bricks v2	output-provisioning.log;output-release.log;output-rollout.log
+96cbf2dc18fbb0611765	secret	GD MSF Ruby Exec Test	README.md;msf-ruby-test.sh;script.rb
+480ce46b0be4176fa1bf9711579b2a07	secret	General Honest License	GHL.md
+d644892c35f6c33fe258	secret	Generate Tile	get.js
+fc726d45063ad26a7b58edc8dffb6266	secret	George Bachel VS Tomas korcak	ANALYSIS.md;BETTER_GEORGE.md
+caf9b17775160a1c115e	secret	Get census 2014 Tiger Geocoder Data	get-geonames-data.sh;get-tiger-data.sh
+c5de01cdfc55a40dcb1b	secret	Gist showing how to print count of API calls	show-calls.rb
+8187654	public	Git - Create empty branch	git-create-empty-branch.md
+53861add8b367856f257cd36676da3fb	secret	GIT: Fetch All Git Repos - Elixir Script	CHATGPT.md;README.md;clone-all.exs;gistfile2.txt
+8a974e3ac7111c8365ec36ade03afe3c	secret	Glaze and Glory: The Rise, Fall, and Resurrection of Jack	ALTERNATIVES.md;ALTERNATIVES_01.md;ALTERNATIVES_TEASER.md;ANALYSIS_CZ.md;ANALYSIS_EN.md;COCKTAILS.csv;COOCKBOOK.md;DYI.md;DYNAMICS_CZ.md;FINAL_01.md;FINAL_02.md;FINAL_03.md;GLOSSARY_CZ.md;HC_1.md;HYBRIS_AND_NEMESIS_1.md;HYBRIS_AND_NEMESIS_2.md;HYBRIS_AND_NEMESIS_3.md;NO_RETURN_1.md;NO_RETURN_2.md;NO_RETURN_3.md;NO_RETURN_4.md;NO_RETURN_5.md;NO_RETURN_6.md;OPTIONS.md;OTHER_01.md;OTHER_02.md;OTHER_03.md;OTHER_04.md;OTHER_05.md;OTHER_06.md;OTHER_07.md;OTHER_08.md;OTHER_09.md;PHARMA.md;PLAN.md;PLAN_0.md;PLAN_1.md;PLAN_2.md;PLAN_3.md;PSYCHO.md;PSYCHONAUT.md;REPORT.csv;REPORT.md;REPORT_1_CZ.md;REPORT_2_CZ.md;REPORT_3_CZ.md;REPORT_CZ.md;REPORT_DETAILED.md;RESPONSE_01.md;RESPONSE_02.md;RESPONSE_03.md;RESPONSE_04.md;RESPONSE_05.md;RESPONSE_06.md;RESPONSE_07.md;RESPONSE_08.md;RESPONSE_09.md;RESPONSE_10.md;RESPONSE_11.md;RESPONSE_12.md;RESPONSE_13.md;RESPONSE_14.md;RESPONSE_15.md;RESPONSE_16.md;RESPONSE_17.md;RESPONSE_18.md;RESPONSE_19.md;RESPONSE_20.md;RESPONSE_21.md;RESPONSE_22.md;RESPONSE_23.md;RESPONSE_24.md;RESPONSE_25.md;RESPONSE_26.md;RESPONSE_27.md;RESPONSE_28.md;RESPONSE_29.md;RESPONSE_30.md;RESPONSE_31.md;RESPONSE_32.md;RESPONSE_33.md;RESPONSE_34.md;RONSON_1.md;RONSON_2.md;RONSON_3.md;RONSON_4.md;RONSON_6.md;RONSON_7.md;RONSON_8.md;RONSON_9.md;STEPKA_01.md;STEPKA_02.md;STEPKA_04.md;STEPKA_05.md;SUBSTANCES.csv;SUBSTANCES_COCAINE.md;SUBSTANCES_LSD.md;SUBSTANCES_NOOTROPICS.md;SUBSTANCES_PSYLOCIBE.md;SUBSTANCES_THC_CBD.md;SUMMARY_1_CZ.md;TOP_50.md;TRANSFORM.md;TRANSFORM_01.md;TRANSFORM_02.md;TRANSFORM_03.md;TRANSFORM_04.md;TRANSFORM_05.md;TRANSFORM_06.md;TRANSFORM_07.md;TRANSFORM_08.md;ULTIMATE.md;nlp-patterns.csv;rhetorical.csv;traits.csv
+6d269df4c8cd4ffe32f9	secret	GoodData	GoodData.md
+5ee07f18c32f388f1b5b	secret	GoodData Connectors Ideas	connectors.md
+005c657a1d35018d8b24	secret	GoodData Ruby Coder Interview questions	InterviewQuestions.md
+7d73e5d3126e47f59df0	secret	GoodData SSO	decrypt-output.md;final.txt;hello-encrypted.txt;hello.txt;minimal.rb;output-recipient-tomas-korcak.md;output.md;signed.txt;sso.rb
+5430afdd107885e43e24	secret	gooddata-ruby - rake notes	output.txt
+04b0d6637be500d36eb6ba825969b45e	secret	Graph of home studio infrastructure	infrastucture.dot
+55ab81449019f8c40ab0771eaadfc7c3	secret	Green Beret	archer-supreme-commander.md;commandos-orchestrator.md;green-beret-tactical-opts.md;guru-commandos-cooperation.md;guru.md;hit-and-run-operations.md;search-and-destroy-operations.md;supreme-command-operations.md
+964aef1451696c88e3e4	public	Handcrafted piece of artwork for finding metrics containing specific word in their expression	output.txt;vlada_find_metrics.rb
+8c1b68030691e07d82db4a9e09856348	secret	Harry Dockerfile	Dockerfile
+c1da0b431b307eb01afa0686755f4231	secret	Hiram - dialyzer	dialyzer.txt
+9638946	public	Hopefully fixed	hooks.rb
+37797c8f35f52cb5ecd4dbc9aefd1177	secret	How To Install GoodData Ruby SDK	INSTALL_LCM.md
+dbe44ece1c85c42df5f0	secret	How to install GoodData Ruby SDK from sources	log.txt
+ed532a320e98bde63eeb	public	How to parse CVS using C++ boost::spirit	boost_spritit_csv_parser.cpp
+d9be6b766c02f0d431af	secret	https://en.wikipedia.org/w/index.php?title=List_of_JavaScript_libraries&action=submit	wiki
+f1fca68fd84be39422cc6408a76a96c6	secret	HUH	01_huh.md;02_homestaticka_rovnovaha.md
+51ba6bc9a32f8ce336c1d4c03115ed07	secret	Igor Ryzov - Manipulujte jako Putin	KREML_1.md
+2be371aedfb2575f6b9c	public	Import separate json files into couchdb	import-data.sh
+f15ca67ce03322f8f304	secret	Initial script for preparing environment for apollo-fat-box puppet	prepare-apollo-fat-box.sh
+7f1183c6ffdd19fad7e7	secret	Invite with muf filter	invite-muf.json
+787fc3474d57b1da5d0a8e11c11a1ec5	secret	IR PVM MCP	IR_PVM.md;IR_PVM_MCP.md;MISSING.md;NEXT.md;PLAN.md;README.md
+1a87cdaf03fb5d580fa6afbdb493e9b4	secret	Iris test with subscriber in forked child	iristest-not-working.js;iristest.js;iristest_child.js;notworking.log;working.log
+fc557752403f3c8b7c484a62ecc643aa	secret	Jak se pozna zmrd	ABOUT.md;README.md;ZMRD.md
+e4ab9a0d22e3568f26644746f07ec20f	secret	Jana Hochmanova	00_BASIC.md;02_ADVANCED.md;03_VZTAH.md
+0a19e08d084b75971b97ff9d28c031e0	secret	JANCA	01.md;02.md
+7598657	public	JavaScript implementation of function for removing duplicate items from array	removeDuplicates.js
+70b4aff6b81e5add8ff9	secret	jetel - https://github.com/korczis/jetel	jetel.json
+09aa219e3f24a0bb6a6d	public	Jetson TK1 Tegra Linux sources.list	jetson-sources.list
+4f9130f6b92105b75de57343b5143f00	secret	jobstack.it crawler	details.js
+68451bae85b0d2c96e7620c2e02a04d0	secret	Johny Depp VS Tomas Korcak	01_BASIC.md;02_01_KORCAK_VS_DEPP.md;02_02_KORCAK_VS_CAPRIO.md;02_03_KORCAK_VS_NICHOLSON.md
+0bd54c345214f9e3f681	secret	Karel	karel.html
+ba3bf643c98bdeacef128046eb61e363	secret	Když LLM hodnotí, jak s ním člověk zachází - aneb jak se model dívá na Sigovu práci	HOW_LLM.md
+0b6b474b802deec7d8ad724a9e5a0820	secret	KX Software Lincese	README.MD
+ed2af1cd21d205ad8f4e5e9e441dd444	secret	LCM synchronization error	lcm_error.json
+6089287	public	libar make output	make-out.txt
+a65536c194f72e6ccbaa	secret	Libor Gemfile Showreal	Gemfile;log.txt;main.rb
+ac1a0cfc6fce0d88e8c034559487edff	secret	LICENSE	CHURITOS.md;CHUROS.md;FULL.md;README.md;SECTION)_31.md;SECTION_00.md;SECTION_01.md;SECTION_02.md;SECTION_03.md;SECTION_04.md;SECTION_05.md;SECTION_06.md;SECTION_07.md;SECTION_08.md;SECTION_09.md;SECTION_10.md;SECTION_11.md;SECTION_12.md;SECTION_13.md;SECTION_14.md;SECTION_15.md;SECTION_16.md;SECTION_17.md;SECTION_18.md;SECTION_18_NEW.md;SECTION_19.md;SECTION_20.md;SECTION_21.md;SECTION_22.md;SECTION_23.md;SECTION_24.md;SECTION_25.md;SECTION_26.md;SECTION_27.md;SECTION_28.md
+614f036344ad5e3ba31f	secret	List of ATMs in Czech republiic	atms.js
+11264206	public	List of RuboCop cops	rubocop-cops.txt
+f42b2a971e6688d893cf	public	List of stuff installed in ApolloCrawlerVagrant.md	ApolloCrawlerVagrant.md
+0171cadc5812628f2c8eba00e2925956	secret	Lvicek, s.r.o.	00_README.md;00_SHRNUTI.md;00_ZAVER.md;01.md;02.md;03.md;99.md
+521b871f0f7fa2ef243749cbf21163ce	secret	MaaS - Mathematics as a Service	example.md
+43fe87b3cdd474380451d06cc2fa39d1	secret	Makupac	AGGRESIVE.md;CHECKLIST.md;EMAIL_1.md;EMAIL_2.md;EMAIL_3.md;LI_1.md;LI_2.md;LI_3.md;LI_4.md;LI_5.md;OUTREACH.md;PLAN.md;POST_1.md;POST_2.md;POST_3.md;STEP_0.md;SUMMARY.md
+977297d6e97765b118cd6c4577e87a09	secret	makupac	launch-makupac.txt
+02482cbcbff4f4ce2bda3d3e32eb1514	secret	MAKUPAC Fulfillment – Rychlá a bezchybná logistika pro váš e-shop, od skladování po expedici!	00_01_RESIME.md;00_ABOUT.md;00_ABOUT_ab.md;00_PROMO_cd.md;00__WE_ARE_MAKU.md;00__WE_ARE_MAKU_91.md;01_CO_JE_FULFILLMENT_ef.md;01_HOW._TODO_gh.md;01_HOW_01_abc.md;01_HOW_02_def.md;01_HOW_02_ij.md;01_HOW_03_ghi.md;01_HOW_03_kl.md;01_HOW_04_jkl.md;01_HOW_04_mn.md;01_HOW_05_mno.md;01_HOW_05_op.md;01_HOW_06_pqr.md;01_HOW_06_qr.md;01_HOW_07_st.md;01_HOW_07_stu.md;01_HOW_08_uv.md;01_HOW_08_vwx.md;02_JAK_ZVLADNOUT_SPICKY_wx.md;03_PERSONILOZAVANE_BALENI_yz.md;80_POPPY.md;81_PLAN.md;83_PLAN.md;84_NO_SHOTET.md;85_PLAN.md;86_ROLES.md;87_EXE.md;88_LOVE.md;89_FAFI.md;90_PRICING.md;91_FINANCE.md;92_FUTURE.md;93_PRICING_01.md;93_PRICING_02.md;99_01_RESIME.md;99_TECEME_01.md;99_TECEME_02.md
+e44124e8a1e07f5513ca28859a448536	secret	Manifest	KORCZIS_SLAM.md;MANIFEST_00.md;MANIFEST_01.md;MANIFEST_02.md;MANIFEST_03.md;MANIFEST_04.md;MANIFEST_05.md;MANIFEST_06.md;MANIFEST_07.md;MANIFEST_08.md;MANIFEST_09.md
+a3ea8e02a8b186dc5cade267e80ba673	secret	Martin Pavlik - Prismatic Report	README.md
+7f933738c5ee4abceb96ed1f37b3115b	secret	ME	author.korczis.md
+c3f7e5c38078c1b91538	public	Microcrawler CouchDB storage backend	apollo-couch-node.js
+11129552	public	More details	yelp-better-listing.json
+da0aa350f99f1f80a3d9e8c0da0f94d7	secret	Mozek VS Biochemie	00_SUMMARY.md;01_BASIC.md;02_ADVANCED.md;03_TEXT_01.md;04_CHARACTER.md;05_ANALYSIS.md;06_FUTURE.md;07_PARTNER.md;08_FINDER.md
+b444ad4a1df313ad0787eb3c58a62a64	secret	Music	ANALYSIS.svg;README.md
+e119bf171bff4ebcab51	public	My attempt to learn haskell	skull-haskell.hs
+5569602	public	My books ..	gistfile1.txt
+7179ba7b94f16c6edcdc882b8450a38c	secret	My MikroTik configuration	mikrotik.rsp
+489db5d8eb537d270bb1ccc4b5517950	secret	My Personal TODO for Alaigned Project	TODO.md
+db6fe155523cae58ab42d6efc4cba6c8	secret	My tmux settings	tmux.conf
+35441770360438176a88255a9b077b2e	secret	Nabla Infinity	00.md;01.md;02.md;03.md;04.md;05.md;DEMO_01.md;DEMO_02.md;DEMO_03.md
+d0277c5eaf07480b5cafd754d680fade	secret	Nabla Infinity	IMPLIKACE_FILOZOFICKE-00-25.md;IMPLIKACE_FILOZOFICKE-26-50.md;IMPLIKACE_FILOZOFICKE-51-75.md;IMPLIKACE_FILOZOFICKE-76-100.md;NABLA.md;VERSION_00.md;VERSION_01.md;WHAT_IS_NABLA_INFINITY.md
+31c92e22165657f2421450aba20a15d9	secret	Nabla-Infinity (∇∞): Rekurzivní introspekce jako fundament nové generace inteligentních agentních systémů	01_NABLA_INFINITY.md;02_NABLA_INFINITY_ROZSIRENA_ANALYZA_INTROSPEKTIVNICH_SYSTEMU.md
+74eec936e3a10fed7991ed9c62b63677	public	NetworkGraph - KuzuDB DSL Real World Example	README.md;social-network.md
+7596243	public	nginx as proxy for nodejs cluster with web sockets configured	nginx.thescratch.io.conf
+852bc7eff2a25f35a80a5286b5c44ae0	secret	Nginx Auto SSL WebSockets Node.js Proxy	README.md;letsencrypt-acme-challenge.conf;mapoffacts.com.conf
+e9517ea51aea26c48b54	secret	nginx configuration file for korczis.com	korczis.com.conf
+f8680aa880495a159a35	public	Nginx configuration for https://github.com/erikras/react-redux-universal-hot-example	mapoffacts.com.conf
+2702e00d0373ce50c899	public	Nginx lethe.it conf - cache, sockets, gzip	nginx.lethe.conf
+6475779	public	Nginx Node.js Proxy with caching, websockets, gzip	the-scratch.conf
+2aa065f963e1da71c7f433062285caf4	secret	NixOS	dmesg.log;fdisk.log;fstab;lsmod.log;lspci.log;lsusb.log;mtab;ps-ax.log
+3260246	public	Node.js + Geddy + MongoDB + search (not working)	gistfile1.txt
+5f239fa763707a59de920edf366f2cb6	secret	One Pager	DESCRIPTION.md;ONE_PAGER.md;SLADKA_CHUT.txt
+8b0566aca648de82a633b0ec930603a4	secret	OSINT: Radovan Janecek	RADOVAN_JANECEK_COMPLETE_DEEP_DIVE_REPORT.md;RADOVAN_JANECEK_DETAILED_ANALYSIS_REPORT.md;RADOVAN_JANECEK_FINAL_DUE_DILIGENCE_REPORT.md
+5414930d83c1a2bc965fd5aacfe8d799	secret	OSINT: Vit Kalvoda	VIT_KALVODA_COMPREHENSIVE_DUE_DILIGENCE_REPORT.md;VIT_KALVODA_ENTERPRISE_CONSOLIDATION_REPORT.md;VIT_KALVODA_FINANCIAL_INTELLIGENCE_DEPLOYMENT_REPORT.md;VIT_KALVODA_OSINT_INVESTIGATION_REPORT.md
+3f27bf3e6ef5bd5a71b089f7f66c508b	secret	OSINT: Zdenek Svoboda	ZDENEK_SVOBODA_FAHR_PLAN.md;ZDENEK_SVOBODA_PHASE_2_CZECH_REGISTRY_REPORT.md
+998353bd31fad18344fe	secret	Output of https://github.com/korczis/bootcamp/blob/master/src/bootcamp.rb	bootcamp.rb-output.md
+24ac60e6e97943d2a38b	secret	Output of simple rake task for extracting annotations	gistfile1.txt
+b6f9e65cf4685c9422499f9aad80fbde	secret	Parsed C4 res file	c4.json
+7155089	public	PersistentObject = Ember.Object + HTML5 Local Storage	persistentObject.js
+51c2dc3bd6092f239801	secret	PGP Public Key - korczis@gmail.com	public.key
+3c776cd68462c5a71292	secret	PGP SSO + SST	connection.rb;output.txt;test_bia_77.rb
+9b2ef919c2026c297b73e276d53e3502	secret	Pillar Component	as_string.ex;as_structs.ex;final.md
+030a6ced2ba877cfe5a00bed2bb724e6	secret	poppyhead - dockerfile with libpostal and 0.2 rust wrapper	Dockerfile
+a402dc18d1311cf0024753c007289786	secret	Post Mortem	README.md
+ec08fa79dd7f7b28ebb8	public	PostGIS Cheat Sheet	HOWTO.md;README.md;postgis.sql
+22667ca5e732c6fb29bd	public	Prepare ubuntu based box for http://github.com/korczis/apollon instalation	README.md;prepare-for-apollon-old.sh;prepare-for-apollon.sh
+1beb9c8772ecd41627676d6f49ea9cb4	secret	Printer Config	0-printer.cfg;1-printer.cfg;2-printer.cfg
+8067f7b62fa9581f389b3c9204b83c26	secret	PRISM: Pattern Recognition and Integrated Social Modeling	01_ADAVANCED_PATTERN_RECOGNITION_FRAMEWORK.md;02_BEHAVIORAL_FINGERPRINTING.md;03_ETHICAL_CONSIDERATIONS_AND_SAFEGUARDS_IN_PRISM.md;04_CONTEXTUAL_UNDERSTANDING_FRAMEWORK.md;05_PREDICTIVE_MODELING_FRAMEWORK.md
+6e7cbed99575dcac17cb1dd240c92a5c	secret	Prismatic - Co to kurva je?	HOW.md;README.md
+aa2a37a654e709727d4aaa978a70723c	secret	Prismatic Configuration	_about.md;_aspects.md;cognitive_biases.csv;data.csv;emotions.csv;fears.csv;linguistic_styles.csv;mental_disorders.csv;motivations.csv;personality_traits.csv;psychological_needs.csv;rhetorical.csv;social_norms.csv;traits.csv;values_beliefs.csv
+2da53c372f7484758478db7aa7a6212a	public	Prismatic Intervention Character Analysis (PICA™) 2025	00-readme.md;01-uvod.md;02-vyznam-pice-pro-muze.md;03-typologie-a-ekonomika-pice.md;04-zivotni-cyklus-pice.md;05-emocni-navratnost-a-rizika.md;06-leasingovy-model-pice.md;07-cenik-picacorp.md;08-smlouva-o-pronajmu-pice.md;09-certifikace-iso-pica-9001.md;10-picaborse-2025.md;11-grafy-ascii.md;12-modely-detailni.md;13-pica-investment-calculator.md;14-zavery-a-doporuceni.md;LICENSE.md;PICA_METRICS.md;PICA_TECHS.md
+dbe6167b64edb180e21e75d7d5150eef	secret	Prismatic Lyrics	KILL_OF_THE_NIGHT_ANALYSIS.md;SAY_YES_DOG_FRIEND.md
+fe7e9fe9f27228138dbd670f1d801f6b	secret	Prismatic Manifesto - Svazek I	PRISMATIC_MANIFESTO_00_PREDMLUVA.md;PRISMATIC_MANIFESTO_01_OBSAH_A_BOOKLET.md;PRISMATIC_MANIFESTO_02_01_MYTUS_O_SVETLE_A_STINU.md;PRISMATIC_MANIFESTO_02_02_ARCHITEKTURA_CHRAMU.md;PRISMATIC_MANIFESTO_02_03_ROLE_POUTNIKU.md;PRISMATIC_MANIFESTO_02_04_RAD_A_CHAOS.md;PRISMATIC_MANIFESTO_02_05_SMLOUVA_A_OHEN.md;PRISMATIC_MANIFESTO_02_06_CERNA_TABULE.md;PRISMATIC_MANIFESTO_02_07_SPEKTRUM_MODALIT.md;PRISMATIC_MANIFESTO_02_08_TRAITY_RUNY_SKLA.md;PRISMATIC_MANIFESTO_02_09_ZAHRADY_INTROSPEKCE.md;PRISMATIC_MANIFESTO_02_10_ZVONY_REASONING_AGENTU.md;PRISMATIC_MANIFESTO_02_11_TAJEMNE_CHODBY_REPLAY.md;PRISMATIC_MANIFESTO_02_12_KOLEKTIVNI_REZONANCE.md
+f2e9333318fb5173fc2cd8be46c9946a	secret	Prismatic Manifesto - Svazek II - Hloubky a Presahy	PRISMATIC_MANIFESTO_00_PREDMLUVA.md;PRISMATIC_MANIFESTO_01_OBSAH_A_BOOKLET.md;PRISMATIC_MANIFESTO_02_13_METAMORFOZA_POUTNIKA.md;PRISMATIC_MANIFESTO_02_14_ETIKA_ZRCADEL.md;PRISMATIC_MANIFESTO_02_15_ALCHYMIE_HLASU.md;PRISMATIC_MANIFESTO_02_16_LABYRINT_ARCHETYPU.md;PRISMATIC_MANIFESTO_02_17_BRANA_PARADOXU.md;PRISMATIC_MANIFESTO_02_18_ETICKE_OHNISTE.md;PRISMATIC_MANIFESTO_02_19_TRANSCEDENTNI_ROVINA.md;PRISMATIC_MANIFESTO_02_20_KOLAPS_CHRAMU.md;PRISMATIC_MANIFESTO_02_21_OBNOVA_A_NAVRAT.md;PRISMATIC_MANIFESTO_02_22_RITUAL_SPOLECNEHO_HLASU.md;PRISMATIC_MANIFESTO_02_23_PISEN_BEZE_SLOV.md;PRISMATIC_MANIFESTO_02_24_LITURGIE_SVETLA_A_STINU.md
+88d533295e40f55625e69c07511b3471	secret	Prismatic Platform	README.md
+65b351415596a013f4923d7efb0c7072	secret	Prismatic Promo	BUSINESS_PLAN.md;B_A_W_1.md;B_A_W_2.md;ELEVATOR_PITCH_1.md;ELEVATOR_PITCH_2.md;ELEVATOR_PITCH_3.md;ELEVATOR_PITCH_4.md;ELEVATOR_PITCH_5.md;INVESTOR_PITCH.md;README.md;TACTICS.md;TACTICS_BLACK.md;TACTICS_WHITE.md;WHY.md
+eb711f060877893e5bf75b13d8ff40ab	secret	Prismatic Reasoning.md	README.md;algo_trading_evaluation.ex
+fbdfc07a1514bc8712080fef8d56c6de	secret	Prismatic Smalltalk	README.md;SIMILARITIES.md
+2917f39adf0fdc54d348eea3c00f733a	secret	Prismatic Super Report	ABOUT_AGENDA.md;ABOUT_METHODOLOGY.md;ABOUT_ORIGINAL.md;ANALYSIS_1_0.md;ANALYSIS_1_1.md;ANALYSIS_1_2.md;ANALYSIS_1_3.md;ANALYSIS_1_4.md;ANALYSIS_1_5.md
+c18ec09a6c9c3f13a94407c31f27b301	secret	Prismatic White Paper - 1.0	PRISMATIC_WHITE_PAPER.md
+67778e62817438938c787594b44605f6	secret	Prismatic Worm	PAPER.md
+8a3385c45958b85ed8162914d52db61a	secret	Prismatic: Janecek VS Korcak	RESPONSE.md
+c44632304208b49cf2e046884ce6a670	secret	Prismatic: Self	ANS_2.md;ANS_3.md;ANS_4.md;ANS_5.md;ANS_6.md;ANS_7.md;ANS_8.md;NEXT.md;REPORT.md;SCORECARD.md;STORY_1.md;STORY_2.md;STORY_3.md;STORY_4.md;STORY_5.md;STORY_6.md;SUMMARY.md
+4cdc82fa7e9ebd9dfceed5cf03063e96	secret	PRISMATIC_BEFORE.md	PRISMATIC_HOW.md
+95c41b600b7744cda6c926c5c31d88a0	secret	Prismatica embodies the elegance of light dispersion and clarity, symbolizing the multi-layered capabilities of modern automation and web interaction. Its architecture combines cutting-edge technologies with a focus on modularity, scalability, and flexibility.	PRISMATICA.md;PROMPT.md
+06ad6918cdb8aa5857969e26ea2f8dba	secret	Profiling Example	test.log;test.rb;test2.log;test2.rb
+eb86cd50f565749be548	secret	Profiling of rest-client vs typhoeus implementatio	results.txt
+a49be9e60e429a823794	secret	Promo for gooddata-ruby-examples	promo.txt
+97d94e4ab428159b190b62d7d04a9f27	secret	Prompts	PERSUATIVE.md
+0b28aa8883a9122349faaa4bddd7fd21	secret	Prototype of Flow library	DESIGN.md
+713d7f0cbf19cf54c244a5446fdeaacd	secret	Průvodce pro začínající psychonauty: Muchomůrka červená (Amanita muscaria)	amanita-muscaria.md
+44784386454a775a759b5c974debd08c	secret	PSM - Protivný Sprostý Matky	PSM.md
+1a00829aee8e6cce0b794b6d7c471ff6	secret	Psychological Lexicon	HARDCUTS.md;HARDCUTS_ABSOLUTE_CLOSURE.md;HARDCUTS_EMOTIONALY_COLD.md;HARDCUTS_EMOTIONAL_REFLECTION.md;HARDCUTS_FUTURE_DISCONNECT.md;HARDCUTS_LOGICAL_DEADLOCK.md;HARDCUTS_META_RESPONSES.md;HARDCUTS_MINIMALISTIC_RESPONSE.md;HARDCUTS_SHUTTING_DOWN.md
+6c8173d93086fd5898b42985e96250cb	secret	Purpose: Pack a Chromium extension directory into crx (v3) format	crxmake.sh
+6b27c8197688e835bf448c31d7157e04	secret	Query	query_stream.ex
+7433f2d38f12126d84be6171a6b21817	public	Query Stream - Transform your Ecto Query into Stream!	query_stream.ex
+7829cc25ad707e6507096b5d10e9922c	secret	Radovan Janecek - Report	ATTACK_PLAN.md;CHARAKTERISTIKA.md;LINGO.md;NOT_GOOD_1.md;PRESLAPY.md;PSYCHOLOGICKY_PROFIL.md;RIZIKA_1.md;RIZIKA_2.md
+742c0cfaa20ff1a68911876e88f9e53b	secret	Random Notes	models.md
+e805ae1e5717b3fb0397	public	Raw socket udp client	raw-udp.c
+77e3037d50dc244d10cf	secret	React Redux API Proxy	api-proxy.js
+bae1cee59a7e6e84414a	public	React Redux Universal Hot Example Error	Screenshot.png;error.txt
+7451199	public	Really simple localStorage wrapper - depends on modernizr	local-storage.js
+8291187	public	Replace for Pavel B	replace.js
+57a14d69d531fbaf798c0b4cb52678e9	secret	Roles & Permissions	roles-n-permissions.md
+91ea4e1750cb520cccda	secret	RSpec output from tests of Ruby SDK	gooddata-ruby-rspec.log
+70b97ccf0939ab6e9afb3df5cba3ec9e	secret	Ruby Interview Assignment	Questions.md
+803fb35f1e25b5102fba	secret	RWG Sample User JSON	sample-user.js
+c2e90d3b37911e3b902953df8754a5b8	secret	Rybina	README.md;README_CZ.md;README_CZ_EXT.md
+0807f194c4b523d5042d546d2fe2555e	secret	SALON HOŘKÉ PRAVDY	FLYIER_01.md;FLYIER_02.md;FLYIER_03.md;PROMO.md
+305673459623d0434200	secret	Sample configuration file working as proxy	nginx.conf
+faf25ddeae257662ca28b4fc76e5a9d3	secret	Sample Data	CZE_adm0.topo.json;CZE_adm1.topo.json;CZE_adm2.topo.json;DEU_adm0.topo.json;DEU_adm1.topo.json;DEU_adm2.topo.json;DEU_adm3.topo.json;DEU_adm4.topo.json;FRA_adm2.topo.json;FRA_adm3.topo.json;FRA_adm4.topo.json;FRA_adm5.topo.json;POL_adm0.topo.json;POL_adm1.topo.json;POL_adm2.topo.json;README.md
+99681f21d363d5b2935127fe97dfeb7d	secret	Sample Skeleton of hierarchical TS logger	logger.ts
+9d890a0db7c7538e0755451bef356374	secret	Self Describing context	SELF_CONTEXT.md
+769271634024b337dfaba7f5a9322edd	secret	Setup when specific condition - https://onlinegdb.com/To_rKNj9q	condiontal-setup-pass-condition.c;condiontal-setup.c;output.txt
+a4a6328be3f9ab2a7dde	public	Short snippet for injecting immutable.js from CDN to page	inject-immutable.js
+8f6f7d31e5f84695f92e04c2a89d8d93	secret	Sig Nihl – 10 moves, jak vyjebat s lidma a mít klid	README.md
+99bc068ef9fb41e8f836	secret	Simple extractor of notes ...	gistfile1.txt
+8905062	public	Simple NGA Geonames to Mongo Importer	geonames-to-mongo.js
+e4d877214d94a1411433	secret	Simple retryable	simple-retryable.rb
+944dccdf250feedd0398	secret	Simple Ruby Script for Loading data into Couchbase	load-geonames.rb
+d8ee7710d56b3f4aa8964848e49232a7	secret	Some Geo Stuff	1-CZE_adm1.topo.json;2-CZE_adm1.topo.json;3-CZE_adm1.topo.json;4-CZE_adm1.topo.json;5-CZE_adm1.topo.json
+7fb8c92fa840e885183a6581b12d56e3	secret	Sonic Playground	alic-going-down-in-a-blaze-of-glory.md
+fe927875933358bb99ff7af23c274dea	secret	Squid as Caching Proxy	squid.conf
+9295189	public	Strange error	gistfile1.txt
+523492dbfd7d5e0bf95294428b890110	secret	Strange FFI Crash	crash.rs;crash.txt;lldb.txt
+6089362	public	Structure of waldboost detector project	gistfile1.txt
+7748775	public	SVG output for achitecture.dot	architecture.svg
+09ca13fe571a38b5ca1d87eecb8776a3	secret	Swift - Bluetooth Service Example	BluetoothPeripheral.swift;BluetoothService.swift;teensy.png
+9e05c1a0555281505f7f0d0c63f58dc1	secret	systemd	cadvisor.service;rendezvous-webrtc.service;rendezvous-websocket.service
+6f1405b6b1178bbe825a8f48b4c1a37a	secret	Tag All Bricks	tag.sh
+aeb9ab958a41a243d5d8	secret	Tasks	IDEAS.md;PROJECTS.md
+140b450eb61bb5da5fba8e7d059eb115	secret	Test gist	graph.yaml
+903f7fb0e0ee3f3a5b1a2ddafbe2d9ec	secret	Test gist	graph.yaml
+a8f8dfd76012dc9cf663d3ea7dd68853	secret	Test gist	graph.yaml
+ab8a3336efa07d7af21dce163d238a56	secret	Test gist	graph.yaml
+ebe95ee73a85046359114d6310aa84a2	secret	Test gist	graph.yaml
+83b5d10dfc345b388bb7	secret	Test of BIA-192	Gemfile;Gemfile.lock;log.txt;main.rb;pack.sh;wrapper.rb
+6589563e65b8165ecc362ea6507a9667	secret	Test Zalando Clients Statements	test-zalando-lcm.sql
+7601345	public	The best way to get the adobe reader version in Javascript. http://stackoverflow.com/questions/3666839/get-adobe-reader-version-using-javascript Credits: http://stackoverflow.com/users/313758/yi-jiang http://stackoverflow.com/users/350794/steven	CheckAdobeVersion.js
+24cf55291a538fe1ad47	public	The Scratch Layout	layout-full.txt;layout.txt
+95d7448cc965032c3320	public	The state of GHC on ARM	build-ghc-arm.sh;build-haskell-on-arm.sh
+5e2faa920af364e298be695ef852ed33	secret	To Je Tomas	BURIAN.md;CULT_FAIL.md;EXE.md;EXE_1.md;EXE_3.md;GOAL.md;HOW.md;PROGNOZA.md;QUICK_RESTART.md;STEP_0.md;STEP_1.md;STEP_2.md
+c62376a450cf58b633a6c82d74a305de	secret	Tomas Korcak - Andrea Babusakova	01_SUMMARY.md;02_TRAITS_SUMMAR.md;03_ANALYSIS_ANDREA.md;04_THE_PROBLEM.md;05_COMMUNICATION.md;06_SIMULATION.md;07_EXPECTATIONS.md;08_EXPECTATIONS.md;09_WHY.md;10_MISS.md;11_CHECK_ANDRE.md;11_CHECK_TOMA.md;12_SCENARIO.md;13_ROMANCE.md;14_MESSAGE.md;15_EVIDENCE.md;16_PREVENT.md;17_DEMO.md;18_LIVE.md
+3296b2aa69d0d63f5592967c5beeed65	secret	Tomas Korcak - Jiri Zajic	ANALYSIS.md;SCORING.md;SUMMARY.md
+36a85b685565c66f2a394863c71617b1	secret	Tomas Korcak <=> Adam Kloboucnik	TKO_AKL.txt
+90ba336e7cf10586183409a46239904d	secret	Tomas VS Vit	00_BASIC.md;01_CORE.md;03_METRICS.md;04_COMPARISON.md;05_FUTURE.md;06_FRICTION.md
+64f558a255c697aea87b	secret	Tomcat Solr Setup	TOMCAT-SOLR-SETUP.md
+50182ef3947a1209490a2d6fc930a7c1	secret	Tomáš Korčák	01.md;01a.md;02.md;02a.md;03.md;03a.md;04.md;04a.md;05.md;06.md;07.md;08.md;09.md;10.md;11.md;NEXT.md
+cd89c4a58262d274eb83f1973f654e1a	secret	Top Czech Entities	README.md
+b2d00ef54c84b14c1d0a7078b40e3587	secret	Toto je plan.	01.md;01_A.md;02.md;02_A.md;03.md;03_A.md;04.md;04_A.md;05.md;05_A.md;06.md;06_A.md;07.md;07_A.md;08.md;08_A.md;09.md;09_A.md;10.md;10_A.md;11.md;11_A.md;12.md;12_A.md;13.md;13_A.md;14.md;14_A.md;15.md;15_A.md;16.md;16_A.md;17.md;17_A.md;18.md;18_A.md;19.md;19_A.md;20.md;20_A.md;21.md;21_A.md;22.md;22_A.md;23.md;23_A.md;24.md;24_A.md;25.md;25_A.md;26.md;26_A.md;27.md;27_A.md;28.md;28_A.md;29.md;29_A.md;30.md;30_A.md;31.md;31_A.md;32.md;32_A.md;33.md;33_A.md;34.md;34_A.md;35.md;35_A.md;36.md;36_A.md;37.md;37_A.md;38.md;38_A.md
+4109e668f39f52ebb4eac8031ade5f2d	secret	Trait Generator	mix_prismatic_trait_generate.txt
+9e38f7b28ad0f0220f90a4729a404f4d	public	Triangulate Topojson ( => Geojson) using earcut.js	triangulate-topojson.js
+4b6911b15dea32171ccb	public	USB Keyboard - https://www.pjrc.com/teensy/usb_keyboard.html	Makefile;example.c;print.c;print.h;usb_keyboard_debug.c;usb_keyboard_debug.h
+8d577b0cbb12049d3bb4	secret	Useful javascript snippets	README.md;css-selector.js
+33b1f19ec04434b4e8d4	secret	Vasek Diff Projects	LICENSE;output.txt;report-changed-metrics.csv;report-dashboards-changed.csv;report-reports-changed.csv;report.csv;vasek-diff-projects.rb
+7f43eba4a93b7cc1b6cda8a7f2745852	secret	Vision Functions	vision-api-endpoint-mapping.md
+31cc75d9d1a7620f5161	secret	Vojtuv Fajnovej Skriptik	vojta_script_01.rb
+31d1e6d3c69fb4b5e340911d8c309f79	secret	VOMASTE.CZ	ABOUT.md;README.md
+8040960d9d7ea4ba65ac928342e924b0	secret	vostrej vosint	README.md;SCALPEL.md
+59734552ce62655263696faf1ad2eff9	secret	Vyjednavani	00_SUMMARY.md;01_ANALYSIS.md
+98bbc44e1e17c6fc4ab80c468a3c098c	secret	Vysledky Skoleni Vyjednavacu	README.md;README_STUDY.md;REPORT.md;REPORT_DETAILED.md;REPORT_SOCIAL.md;SCENARIOS.md;SVM.md;TACTICS_EAF.md;TACTICS_TCC.md
+2005842	public	What the heck is listening at port 80?	Surprise
+19e20329204748111781f0bd1d8d2d6d	secret	Where is my deposit?	CEX_IO.txt
+11128390	public	Yelp microcrawling result example	yelp.json
+4b8209fa22297898b8c0	secret	ZD's attempt to add user	output.md;zd_auth.rb;zd_auth_orig.rb
+87b421aea35b9b041cc64e30321293c8	secret	ZDECHLINA	00_README.md;01.md;02.md;03_ASCITES.md;04_PARACENTAZA.md;05_ALBUMIN.md
+4bcdd7c94c6989d4adacd5d41c8e2f49	secret	Zeman - Transparentni ucet	README.md;data.json;transform-json.sh;wordcloud.r;words.csv
+20561d3c49522eab2b689185b425e4ae	public	Čeština v elasticsearch	gistfile1.sh
+19abcabc07f95ffd02cdaaa4f5b1a919	secret	„Brutální Sig Nihl denní heatmapa commitů — sekera padala nejtvrději 3 hodiny zpátky, 26 řezů v kuse, zbytek dne rozesetý v pulsujících dávkách krve a kódu.“	HRA_00.md;HRA_01.md;README.md;REPORT.md;SRAC_00.md;SRAC_01.md;STIPANA_00.md
+5dc801a6e7c0eafe0c27c8076a66c30c	secret		HOW.md;MANIFESTO.md;README.md
+c357d01b24211c0a10ca5e4c39a03148	secret		ACADEMIC_CZE.md;ACADEMIC_ENG.md;README.md;README_BI.md;TECH_CZE.md;TECH_ENG.md;WHITE_CZE.md;WHITE_ENG.md
+62135555754ca666e1eeb72431469331	secret		WHY.md
+a660021afb4d4034d77392ba7b318c1a	secret		PHASE_001.md;PHASE_002.md;PHASE_003.md;PHASE_004.md;PHASE_005.md;PHASE_006.md;VOMASTE.md
+7b1a5df0e86248b2927d455890eb6b90	secret		PROMPT-01.md;PROMPT-02.md;README.md
+63471d5aac88affb464953c43b445bf0	secret		PROPT-01.md;README.md
+01e60512f9a8543af85a3c9346819880	secret		WORKLOG.md
+a4b5156f6e20bc44e5520062fcf8d19f	secret		DD.md
+baf0af2c9360b264ca5822ba6ee10dc4	secret		LIFE.md;LINGO.md;PERCENTILE.md
+862763ac65145484f394ba4da57d3fdf	secret		SANDRA.md;SANDRA_ANALYSIS.md;SANDRA_OUTCOME.md
+a5fc076e893c0d33f01b0c2507f27762	secret		OSINT.md
+c7507ca8f60de128a02b05efab52f8b2	secret		REVIEW.md
+89a5b28d59046f0f556d315a97629ef8	secret		OUT_001.md
+f525e17ab44104f800ffa5aa268fe15f	secret		final.html
+d35bd4a2b8d6f0788c041a83d861b237	secret		AI_INTERFACE.md
+30007280678473135d9cea9aa3115f50	secret		MATCH_KORCZIS_1.md;MATCH_KORCZIS_2.md;MATCH_KORCZIS_3.md;MATCH_KORCZIS_4.md
+b96c784be0cb177239a277016b5760e9	secret		PRISMATIC_DD_ZHURST.md
+7797a365df3bc72c4f7cc66b57c2ac96	secret		ABOUT.md;ME.md;PART_01.md;PART_02.md;PART_03.md;PART_04.md;README.MD;SUMMARY.md
+03dc312844deaa21b76bd90526d4acb7	secret		KORCAK.md
+6f5810e6e93941bfc50b1a0f7d486c59	secret		TOMAS_KORCAK.md
+31284ac08112cc72359aebdb0f022d90	secret		PLAN_DAY_001.md;PLAN_DAY_002.md
+8c34e0df1995e8361b2d2d653ce3def1	secret		VERDICT.md
+d165ba1aa92568c7090c485f2642254e	secret		OPEN_CLAW_VS_PRISMATIC.txt
+11544da69fb76d0ca813da8f72ea1bb8	secret		PROJECT_STATUS.md
+ffdf7c795e9af75181d4424cb0163c69	secret		dd-report-v1.md;report.json;report.md
+5a92a7c6ac49fde14b7565379ec3648d	secret		DEBRIEF.md
+d8ea82dc25503b1115dfcfe86cb07ebc	secret		PATAK_1.md;PATAK_2.md;PATAK_3.md;PATAK_4.md
+f62d68a937306765b2f32fe1ea596569	secret		PLAN.txt
+0434ea3779270f662ba849c90af31935	secret		JV_PROPOSAL.md
+1d271895cbb94b55ad492cfcf4d871b1	secret		aggressiveness.ex
+f5347a2df748392bf1c680ad9805d209	secret		log.txt
+2e0bd0e928284d39eb77b4050f48539f	secret		DEPLOY.txt
+a0527f8da4a3ca48057ed5fd437d3ac2	secret		DOCTRINE.md
+30a8ee905b7183d3bd01ed8511b89d28	secret		GLOSSARY.md
+118d035b023e416c3afdee21ddf8eb89	secret		DOBRE.md
+ae13786ad09f472c13ac83049c187ba2	secret		ARCH.mermaid
+ae17c67f4377cd40c1f0a77918bb1998	secret		PRESALES.md
+332d238b2009ec808889831fe9238e2a	secret		KNOWLEDGE.md
+9575df81fbaef4aa5ad254a8723d1a9a	secret		KORCZIS.md
+412996340bba19bb1b1a2ea08a8df497	secret		KW_00.md;KW_01.md;KW_02.md;KW_03.md
+e0c9559018f0f7c90c3e0bf6d2a7d792	secret		CER_OSOBA.md
+69d45b52578792e9fbfe70b219dd2a7a	secret		KIWI_VS_KORCZIS.md
+79bcca4f13d3d2fcbfbcf598e771935d	secret		ABLE_AIAD.md
+76f45936a5f5468851ce11ddf07cb4fe	secret		ABLE_AIAD.md
+e7560e25c450c7ecc2a026c44715417d	secret		SROVNANI.md
+709967ecd3e5d560f8b59a9bcc134437	secret		DUET.md
+85e0bafb8acfbd925606c4d07becca9f	secret		EON.md
+89223e60512e3f8c7d9b87e4b5c7369c	secret		REPORT_VERZUZ.txt
+c0a84803ea0187430f7f92fda6d634fe	secret		2025-11-26-prismatic-aiad-injection-session.md;OUTPUT.txt
+85ac7a2c5fcd8f39ce55d27d6481a2e6	secret		DIANA_CERNA.md
+e8c7261bf0e9a1d662f05472bc91ec52	secret		DEBRIEF_01_TODO_ACCELERATION.md
+39ce87dd30f3a17169788acb836c9c04	secret		BOOKLET.md;CONTENT.md;KAPITOLA_01.md;KAPITOLA_10.md;KAPITOLA_11_PRACE_JAKO_ZPOVED.md;KAPITOLA_15_KOD_CO_TI_ROZBIL_HLAVU.md;KAPITOLA_24.md;KAPITOLA_34_ARCHITEKTURA_CHAOSU.md;KAPITOLA_38.md;KAPITOLA_41_PRESNOST_STRELBY_PRESNOST_SLOV.md;KAPITOLA_47.md;KAPITOLA_50.md;KAPITOLA_64_SLOVA_CO_NIKOMU_NIC_NEDLUZI.md;README.md
+e6466b5d45764b19df56b15fd7b4a036	secret		CENOVA_NABIDKA.md
+d6e0bc867f7f954eec895b8abd258cb1	secret		ANALYSIS_01.md;ANALYSIS_02.md;ANALYSIS_03.md;ANALYSIS_04.md;ANALYSIS_05.md;ANALYSIS_06.md;ANALYSIS_07.md;ANALYSIS_08.md;ARCHITECTURE.md;README.md
+f416fbe4549059cd051b2df4c333f648	secret		LLM-IR-EXAMPLE.md;LLM-IR.md;README.md
+a3394343f8ef8d41d179b0493a0701d2	secret		ANSWER.md
+b9d5d4c36500ccacfb28648843f32547	secret		REPORT.md
+5fef7f882172e067df470ab547540dbf	secret		CV.md
+5d46860a37a9d9c1242bdf90d5ad3e04	secret		README.md;SHO_L04.md;WHO_L00.md;WHO_L01.md;WHO_L02.md;WHO_L03.md;WHO_L99.md
+4a33b8f0b9a19e225ad9a2c33f8b3ce6	secret		ARCHITECTURE_BASIC.md;ARCHITECTURE_DETAILS.md;ARCHITECTURE_EXTRA.md;ARCHITECTURE_ULTRA.md
+cc42865a8eea4dfc863f2d4eeee9702b	secret		AGENTS.md
+ab5f680c97c8a32fddac11ae079f622b	secret		ANSWER.md;GTM.md;MANIFESTO.md;MONETIZATION.md;QUESTION.md;ROADMAP.md;ROAD_TO_PERDITION.md;STIPANA.md;WHAT.md
+8c4a760be0c559e6ccb0a44f4b2ccd6f	secret		PRISMATIC.md
+d0144f4990d78cd3a2bf3e01a58bc65d	secret		MERKLE_HUNK.md;README.md
+dcefcf800423748f44d66213c6c2ca99	secret		CALL_CHAIN.md
+c4a86be035015a332c1c97f3bcfdfb08	secret		REJZAK_01.md;REJZAK_O2.md
+78d55780060eb637242d0f13f0fa6d9d	secret		TOMAS_KORCAK_BASIC.md;TOMAS_KORCAK_EXTENDED.md;TOMAS_KORCAK_FULL.md
+8e75d43882e5af03d573fc8c94b3dba6	secret		PITCH_DECK.md;README.md
+d88783c51aa67a826b042c7fa7cff550	secret		RYPOS.md
+48cdcdfeec163796064ef85720c7fb09	secret		COMPABILITY.md;ENCOUNTER.md;LEX_RADOS_KORCAK.md;README.md;REPORT.md;REPORT_12_LEVELS.md;REPORT_VULGAR.md;YEBNUTO.md
+84c1ff4614c356643c0bfe2d3747b0e6	secret		README.md
+cf04c5dda4f3efb2c615cf41ef47f7e2	secret		01-unemployment-fraud-investigation.md;02-enhanced-due-diligence-vasina-cenkova.md;03-criminal-complaint.md;README.md;unemployment-fraud-executive-summary.md
+ce57435c75f9054a51f441ebf1a698a9	secret		AGGRESSION.md;ANGER.md;BALANCE.md;BRUTALITY.md;CALM.md;CLARITY.md;CORE.md;CREATION.md;DEDICATION.md;DOUBT.md;ENEMIES.md;FEAR.md;FRIENDS.md;FUCKERS.md;INTEGRITY.md;MOTIVATION.md;PAIN.md;README.md;REDEMPTION.md;REPORT.md;REVANGE.md;SELF.md;SUMMARY.md;TRUTH.md;UNCERTAINTY.md;VIOLENCE.md
+9969e3d547ddef09eac502e4a52f388c	secret		PRISMATIC_01.MD
+5bf62e0fb76d4ad1ae7719b36fa8a201	secret		2025-10-10-jan-hladik-investigation.md;2025-10-10-jan-hladik-media-intelligence.md;2025-10-10-jan-hladik-osint-investigation-framework.md;2025-10-10-jan-hladik-property-intelligence.md
+96cab303b40987c23d4668e397a85d67	secret		README.md
+66d5667245d119598cf63578a0c45992	secret		PICA_VS_ZMRD.md
+c6bd3e39c6ab86d0fd0b7791fd7b8d7c	secret		2025-10-09-due-diligence-lukas-rychnovsky-ENHANCED.md;2025-10-09-due-diligence-lukas-rychnovsky.md;2025-10-09-due-diligence-michal-rychnovsky.md
+1c8d779cb4606f67eb275e67884c1351	secret		CLAIMS.md;DISTOPY.md;HROZBA.md;KILL.md;PRISMATIC_DYNAMICS.md;README.md;VEN.md;Yo.md
+16ec5df2910460d77ebc2f03422f1895	secret		MONTE_CHRISTO.md
+6be24242f9be0a8ebb30754af32f15e1	secret		WHAT.md
+8eae1a95f58bb7f752696eac12a8fe77	secret		SOCIETIES.md
+c6f5a4cac25d25e45af59e784068891b	secret		CO_NEDOMRDAT.md;DOCHCANEC_A_POCHCANEC_EXT.md;KRUPICA_PLAN.md;MERGERS_AND_ACQUISTIONS.md;NESRAT.md;PICE_OJEBANY.md;POCHCANCI_A_DOCHCANCI.md;PODEL_VYJEB_VYCHCAN_PRODEJ_PLAN.md;README.md;STIPANA.md;VYMRDANY_VYPICENKY.md
+16948e808a6f80a1db15590037299fba	secret		AGENTS.md;AGENTS_REGISTRY.md;command-integration-diagram.md;cross-domain-command-integration.md
+71b326f268a057aaf92ecf7a3cc1f49a	secret		DUE_DILIGENCE_ANDREJ_BABIS.md;KOMPLETNI_PREHLED_SOUDNICH_KAUZ.md;KOMPLETNI_SPISOVE_ZNACKY.md
+03464dff861c896c03494ecafe29d170	secret		GLOSSARY.md
+d719546506e3380848611747ae7cac47	secret		GLOSSARY.md;MORAL_FRAME.md;README.md;VYMRDANCI_VYPICENI.md
+4b1e30c4aa4119be61bd251f1c00d933	secret		TOMAS_RASOVSKY_BUSINESS_INTELLIGENCE_REPORT.md;TOMAS_RASOVSKY_COMPREHENSIVE_DD_REPORT.md;TOMAS_RASOVSKY_FINANCIAL_FORENSICS_ANALYSIS.md;TOMAS_RASOVSKY_KOMPLETNI_OSINT_ANALYZA.md;TOMAS_RASOVSKY_OSINT_DD_REPORT.md
+cf0ec99d843419faad80d55d7f2c70df	secret		DANIEL_KRETINSKY_FINANCIAL_INTELLIGENCE_REPORT.md
+e85253824d9b19a074256d45f47e681e	secret		MONSIEUR_KORCZIS_A_JEHO_PRISMATIC.md
+667199f9ac0114ba973a9445f2b5308c	secret		ENHANCED_DUE_DILIGENCE_VASINA_CENKOVA.md
+99f1b7b67ebe231e58d6efab1afdb1f9	secret		HR_ASSESSMENT_RADOVAN_JANECEK.md;HR_ASSESSMENT_RADOVAN_JANECEK_PREZIDENT_ZEMEKOULE.md;HR_HODNOCENI_RADOVAN_JANECEK.md;README.md
+d0dda5c9ab59e0d7ee0a89b05c39c79d	secret		BRUTALNI_PESIMISTICKY_REPORT_MONETIZACE.md;ELIXIR_AGENTIC_BRUTALNI_REALITA_CHECK.md;NABLA_INFINITY_COMPREHENSIVE_ANALYSIS.md;NABLA_INFINITY_DEEP_TECHNICAL_ANALYSIS.md
+27db27dbae062cd3a2af0ad099e2c6ae	secret		COMPREHENSIVE_DUE_DILIGENCE_BC_MIROSLAV_SEMORA_KONOVO.md;PIVNICE_U_TYGRA_DETAILNI_ANALYZA_SE_ZDROJI.md;PIVNICE_U_TYGRA_REGISTRY_SUMMARY.md
+f5576d4cbd0efc54f0af9dc45903c04e	secret		ROSTA_PENAZ.md;ROSTISLAV_PENAZ_DETAILED_ANALYSIS_REPORT.md;ROSTISLAV_PENAZ_DETAILED_ANALYSIS_REPORT_EN.md
+fce3946c0cd1b14f48bde04ed6e9251d	secret		CONVERSATION.md;PRISMATIC.md
+fc83d167078eb194688164673bce8908	secret		NAVIEWER.md;README-AGENTS.md;README.md;REPORT_000.md;REPORT_001.md;agents-meta-guru.md;vision-api-endpoint-mapping.md;vision-architecture-analysis.md;vision-functions-inventory.md;vision-refactoring-plan.md
+a1ae663ae96bb5a87fb6338ff9310965	secret		ERRORS.md;README.md;REPORT.md;ROADMAP.md;TECHNICAL_IMPLEMENTATION_REPORT.md
+7ec66f63a5d9a5380342692339386a68	secret		00_README.md;01_ADR.md;02_ADR-007.md
+22dc57138c3759ad04a8057477487297	secret		download-all-gists.sh;download-all-gits.sh
+968b27ff10e738d457f16dd49a9a1c24	secret		RIMSKY_NUMERA.md
+46b764918fddb661c7f67e09031f6907	secret		PRISMATIC_SORA_01.md;PRISMATIC_SORA_02.md;PRISMATIC_SORA_03.md;PRISMATIC_SORA_04.md;PRISMATIC_SORA_05.md;PRISMATIC_SORA_06.md;PRISMATIC_SORA_07.md;PRISMATIC_SORA_08.md;PRISMATIC_SORA_09.md;PRISMATIC_SORA_10.md;PRISMATIC_SORA_11.md;PRISMATIC_SORA_12.md
+749428a1903f9300e4d701783101704d	secret		KRIZOVY_PLAN.md
+67b1c61716df44a0f05ecc28f4b9887d	secret		absolutni-epistemicka-disolucni-komora.md
+1432a6e507ca3f43ed41373983078c3e	secret		_toc.md
+d7b77459560f5a8de7294157e5ba600e	secret		01.md;02.md;03.md;04.md;05.md;06.md;07.md;08.md;09.md;10.md;11.md;12.md;13.md;14.md;15.md;16.md;17.md;18.md;19.md;20.md;21.md;22.md;23.md;24.md;25.md;26.md;27.md;28.md;29.md;30.md;31.md
+e813acd990b9e697187f8134123f1b2a	secret		AM_I_BRUTAL.md;AM_I_EGOIST.md;AM_I_FUCKER.md;AM_I_HUMBLE.md;AM_I_MANIPULATOR.md;AM_I_NEGOTIATOR.md;AM_I_PSYCHO.md;AM_I_ROUGH.md;AM_I_SADIST.md;AM_I_TOUGHT.md;AM_i_BAD.md;ANALYSIS.md;CHECKLIST.md;DISCLAIMER_ETHHICAL.md;REPORT.md;REPORT_REFERENCED.md;VERBAL_SCALPEL.md;VERBAL_SHADOW_surgeon.md;WARNING.md
+57d1804cd255628d2939387ed740ebc9	secret		README.md
+7eb1bbcfb1f0cd9bf8c0f26c6872d7fd	secret		PROFILE.md;PROFILE_EXT.md;PROFILE_FULL.md
+449e9d823b72074fb50487a3e01b3392	secret		README.md
+168cfaa8c60b347f433d5d936a91b9ce	secret		NEGOTIATOR.md;README.md
+3ea9e0e96217e41b1409f2c91fb82706	secret		ANALYSIS.md;GLOSSARY.md;README.md
+9b860df57a1abc14871ec85f44b2c180	secret		README.md;README_TIER_5.md;S01.md;S02.md;S03.md;S04.md;S05.md;S06.md;S07.md;S08.md;S09.md;S10.md;S11.md;S12.md;S13.md;S14.md
+d0e58020531ff4b332e1ed98a282a54c	secret		IDF.md;NEGOTIAOTOR.md;SCENARIOS.md
+6ccfdd74668c919eca6cc4e3f0ee1914	secret		POSTMORTEM.md
+e3e692399128539130f262f7a76869e1	secret		NONO.md
+b57e80ca6cca5c34d3967fb81ff2b0d1	secret		01_PARALDEHYD.md;02_SYNTEZA.md;03_FARMAKOLOGIE.md;04_FARMAKODYNAMIKA.md;05_KLINNICKE.md;06_TOXIKOLOGIE.md;07_HYPNOZA.md;08_LEGISLATIVE.md;09_SHRNUTI.md
+303e8d3bcb3298c2a5e0bce12f725913	secret		ARCHETYPY.md;BEDLA.md;BEDLUIN.md;BLIZNA.md;BODAT.md;BODLINA.md;BODLO.md;BRIZKA.md;BROSKVICKA.md;BUCET.md;BUK.md;BUKANYR.md;CERTUV_KOLAC.md;DAVACKA.md;DREVENA.md;DRN.md;DRNENI.md;DRVOSTEP.md;FIALKA.md;FILIPINSKA_FRNDA.md;FOUKNOUT.md;FRNDICKA.md;FUJARA.md;FUKAR.md;JAHODA.md;JESKYNKA.md;KADIDLO.md;KLADELKO.md;KLEKANICE.md;KOZINEC.md;KRAVINEC.md;KULECNIK.md;KUNDIANKA.md;KUNDOZA.md;LISTICKA.md;MRDAVKA.md;MRDAVY_OCI.md;MROUSKANI.md;NAPICHNUTI.md;NASADA.md;PAVUCINEC.md;PISKAVICE.md;POPOJETI.md;POPOSEDNUTI.md;POVOZENI.md;PROTAHNUTI_LESEM.md;RAFEK.md;REZAVA_PUMPA.md;ROZCISNUTI.md;ROZTOCENI_KOZISTE.md;RUZOVKA.md;RYBAR.md;SKEBLICKA.md;SKVIRA.md;SKVIRKA.md;SLEMDRIAN.md;SLEMOVKA.md;STARA_BRECA.md;STRIKACKA.md;SUCHEJ_DRINK.md;SUKACKA.md;TECHNIKA_ANALNI_KAPITULACE.md;TECHNIKA_DISOCIATIVNI_KLIC.md;TECHNIKA_HLAS.md;TECHNIKA_INTROSPEKTIVNI_REC.md;TECHNIKA_KDYZ_KUNDA_MLUVI.md;TECHNIKA_KLICOVA_DIRKA.md;TECHNIKA_KRK.md;TECHNIKA_KUNDA_JAKO_KOGNITIVNI_PORTAL.md;TECHNIKA_ORGASMISTICKA_ANULACE.md;TECHNIKA_PISS.md;TECHNIKA_PONIZENI.md;TECHNIKA_RYTMUS_FORMA_VLASTNICTVI.md;TECHNIKA_SUKANI_BEZE_JMENA.md;TECHNIKA_SVAZANI_SYNTAXE.md;TECHNIKA_TEKUTINY.md;TECHNIKA_UDUSENI.md;TECHNIKA_VERBALNI_DOMINANCE.md;TECHNIKA_VYSMECH.md;TECHNIKA_ZNICENI_MAKEUPU.md;TECHNIK_SPIT.md;VEJMRDA.md;VETVICKA.md;VIETNAMSKA_NAVSTEVA.md;VIETVENI.md;VRTULNIK.md;VRZANI.md;VYMRDANEC.md;VYZOBANA_KUKURICE.md;ZADNI_VRATKA.md;ZUZLANI.md;Z_DOTAZNIK_01.md;Z_DOTAZNIK_02.md;Z_MANUAL_01.md;Z_MANUAL_02.md;Z_MANUAL_03.md;Z_MANUAL_04.md;Z_MANUAL_05.md
+6883b637c80d6d2ba699eda9c4af42a9	secret		APPRECIATION_AMPLIFICATION_SYSTEM.md;CRISIS_STABILIZATION_PROTOCOL.md;EMOTIONAL_DESENSATIONAL.md;FUTURE_CONFLICT_SIMULATION.md;PREFRENCE_CONVERGENCE_MONITOR.md;RISK_SCANNER.md;SCENARIO_MATRIX_ANALYSIS.md;SCHEDULED_NOVELTY_INJECTION.md
+c061abfcabbe742a5952b8d6e1eb2589	secret		PICA_1.md;PICA_2.md;PICA_3.md;PICA_4.md;PICA_5.md
+2131af27807198d2783f0078ce7e34c5	secret		SLOVNIK.md
+c31c7a83c1ccff565ee301158ff02734	secret		BANNERS.md;CHECKLIST.md;EXAMPLES.md;PERSONAS.md;PRINT_LETAK_A5.md;PRINT_PROGRAM.md;PROMO.md;PROMPT.md;PROMPT_TEMPLATE.md;RADIO_SPOTS_15s.md;RADIO_SPOTS_30s.md;RADIO_SPOTS_60s.md;README.md;SOCIAL_FACEBOOK.md;SOCIAL_INSTAGRAM.md;SOCIAL_TWITTER.md;STYLEGUIDE.md;TEXTS.md;WEB_HOMEPAGE.md;WEB_PROGRAM.md
+e13b59d686ca270fe804ba27051f5ce3	secret		00-projects.md;01-risks.md;02-risks-advanced.md
+79fd950c967f3a3570f908ff8238b259	secret		BRO.md;FELLA.md
+06d76c1910c62a0aa3fa0b52c905e112	secret		branches.txt
+c0a6e0fcaed5b4e5360c20b527713ffb	secret		LEGAL.md
+33bcbf0ec12b71ff48c9ed42134e8409	secret		alaigned_seeder_hash_helper.ex;gistfile1.txt;gistfile2.txt
+70f09b489526bc5ecf8438400c3c4fdf	secret		hypersyntakticka-anihilace.md;implozivni-rekurze.md
+a59c632d0f5ea9e0186704796d72c73d	secret		01_SOUHRNY_REPORT.md;02_ROZSIRENY_REPORT.md;03_ROZSIRENEJSI_REPORT.md;04_PSYCHO.md;06_METRICS_BEHAVIORAL.md;06_METRICS_BRUTALITY.md;06_METRICS_COGNITIVE.md;06_METRICS_COMMUNICATION.md;06_METRICS_DARKNESS.md;06_METRICS_EMOTIONAL.md;06_METRICS_ESO.md;06_METRICS_FEAR.md;06_METRICS_LINGUISTIC.md;06_METRICS_MANIPULATIVE.md;06_METRICS_MORAL.md;06_METRICS_NEEDS.md;06_METRICS_NLP.md;06_METRICS_PSYCHOLOGIC.md;06_METRICS_PSYCHOLOGICAL_TERROR.md;06_METRICS_RHETORICAL.md;06_METRICS_SM.md;06_METRICS_SOCIAL.md;06_METRICS_VALUES.md;06_METRICS_VIOLENCE.md;07_METRICS_WEAKNESSES.md;08_HELP.md
+4ac64c22ceea18e9a51592c21042efdf	secret		ABOUT.md;AGENT.md;AGENT_.md;AGENT_README.md;ARCHITECTURE.md;BLACKBOARD.md;BLACKBOARD_README.md;CLIENTS.md;DESIGN.md;INTEGRATION.md;LLM.md;MIDDLEWARE.md;MIDDLEWARE_README.md
+77ab51eac9f85fafd3f1049667ce7961	secret		MARIANKA.md
+374db4d673e432e92537222e60054887	secret		01.md;02.md;03.md
+4b126b31444853dd89a784b5756ce523	secret		01.md;02.md;03.md;04.md;05.md;06.md;07.md;08.md;09.md;10.md;11.md;12.md;13.md;14.md
+441d31c0761a62fe284f6384743d526f	secret		STRUCTURE.md;applications.md
+de03b4df70b20243a37df6f99627f417	secret		01.md;02.md;03.md;04.md;05.md;06.md;07.md;08.md
+b74fb9f48a9bacb4c2de46d6a002ca40	secret		01_CORE.md;02_BASIC.md;03_LOGICAL_PARADOXES.md;04_COUNTER.md;05_QUESTIONS.md;06_RESISTANCE.MD;07_BREAK_COMPOSURE.md;08_BREAK_COMPOSURE_ADVANCED.md;09_REBUTTAL_SCRIPTS.md;10_LIVE_MEDIA.md;11_BACK_TO_TABLE.md;12_SIMULATION.md;13_SIMULATION_EXTENDED.md
+e8a92798dc411e835e6d45a9a075782f	secret		01_FIRST_CONTACT.md;02_CHARACTERS_BASIC.md;03_NETWORK.md;04_CHARACTERS.md;06_CLASSIFICATION.md;07_CHART.md;07_SOCIAL_ANALYTICS.md;08_CHARACTERS.md;09_IMPACT.md;10_WRAPUP.md;11_PLAN.md;11_PLAN_A.md;12_HOW.md;99_CONVERSATION.md
+efd100d1ad77b15a7a62587fe757cf8c	secret		01_HOW.md;02_SCORE.md;03_SUMMARY.md;99_PREQUEL.md
+6c4270a1398077e8ac5e0fdd1c221c0a	secret		README.md
+43984c89c52322027de4a35df0d3b3f6	secret		COGNITIVE_ANALYSIS.md;COUSINE.md;FINAL.md;_README.md
+fcbfe9c93fce0408894fc54f3b35b910	secret		ABSTRACT_CZ.md;ABSTRACT_EN.md;CHEMIAL.md;FB.md;HMYZ.md;NEW_ORDER.md;REPORT.md
+f310743b81792dca828caa62c9d366ff	secret		LEGAL_PITCH.md
+cd467696deaae8e5120d9694e7645895	secret		00_README.md;01_TEXT.md;02_PROFILE.md;03_TRAITS.md;04_TRAITS.md;05_EMOTIONS.csv;99_FB.md
+f3f0432b0c07a9f16493cef13770e06c	secret		FAIRNESS.md;FAIRNESS_01.md;FAIRNESS_02.md;FAIRNESS_03.md;FAIRNESS_04.md;FAIRNESS_05.md;FAIRNESS_06.md;FAIRNESS_07.md;FAIRNESS_08.md;FAIRNESS_09.md;FAIRNESS_10.md;FAIRNESS_11.md;FAIRNESS_12.md;FAIRNESS_13.md;FAIRNESS_14.md;FAIRNESS_15.md;FAIRNESS_16.md;FAIRNESS_17.md;FAIRNESS_18.md;FAIRNESS_19.md;FAIRNESS_20.md;FAIRNESS_21.md;FAIRNESS_22.md;FAIRNESS_23.md;FAIRNESS_24.md;FAIRNESS_25.md;FAIRNESS_26.md;FAIRNESS_27.md;FAIRNESS_28.md;FAIRNESS_29.md;FAIRNESS_30.md;FAIRNESS_31.md;FAIRNESS_32.md;FAIRNESS_33.md;FAIRNESS_34.md;FAIRNESS_35.md;FAIRNESS_36.md;FAIRNESS_37.md;FAIRNESS_38.md;FAIRNESS_39.md;FAIRNESS_40.md;FAIRNESS_41.md;FAIRNESS_42.md;FAIRNESS_43.md;FAIRNESS_44.md;FAIRNESS_45.md;FAIRNESS_46.md;FAIRNESS_47.md;FAIRNESS_48.md
+591dd2ebe9452dc083d98f681847d376	secret		ABOUT_ME.md;DIAGNOSTIC.md;PROFILE.md;REPORT_01.md;REPORT_01_01.md;REPORT_01_02.md;REPORT_01_03.md;SCENARIOS.md;SCENARIOS_ANALYSIS.md;SCENARIOS_DESCRIBED.md;SCENARIOS_EXTREME.md;SCENARIOS_SCORING.md;SCORE.csv;SCORING.md;SCORINGY_PSYCHOLOGICAL.md;SCORING_BRUTALITY.csv;SCORING_DANGEROUSNESS.csv;SCORING_DARKNESS.csv;SCORING_NEGATIVE.csv;SCORING_PSYCHIATRIC.md;SCORING_PSYCHOPATHOLOGICAL.csv;SCORING_SITUATION_1.md;SCORING_SUMMARY.md;WARFARE_1.md;WARFARE_2.md;WARFARE_3.md;WARFARE_4.md;WARFARE_5.md;WARFARE_6.md;WARFARE_7.md;WARFARE_8.md;WARFARE_9.md
+ee44cb9c1b95af24cce4fb755b851495	secret		YAROSLAV_TITENOK_01.md;YAROSLAV_TITENOK_02.md;YAROSLAV_TITENOK_03.md;YAROSLAV_TITENOK_04.md;YAROSLAV_TITENOK_05.md;YAROSLAV_TITENOK_06.md;YAROSLAV_TITENOK_07.md
+acfbfec8c611025dfb12b15cf88cbb68	secret		ANAYA_AHUYA_01.md;ANAYA_AHUYA_02.md;ANAYA_AHUYA_03.md
+32c4a7ee10ae45875e2e9e644573d9b6	secret		01_A.md;01_B.md;02_A.md;02_B.md;03_A.md;03_B.md;04_A.md;04_B.md;05_A.md;05_B.md
+e7e67d87a8eaffd476b3dd81966cdefa	secret		TRIP.md
+bbc6e9061da0ac655e0b29e295ee3d50	secret		2025_02_AGRO_FOOD_SEC_CONFIDENTIAL.md;BIOCHEMISTRY.md
+482be410d2d1f5cd654cde697368e2d5	secret		TOP_10.md
+6d5025051b0f637042994164db316753	secret		WARFARE.md;WARFARE_EXECUTION.md
+3767fedf7534ea963f5ecceb9901161e	secret		_hierarchy_1.md;_hierarchy_2.md;_hierarchy_3.md;cynismus.json;ironie.json;sarkasmus.json;satira.json;trolling.json
+aa5954efa334df4a23e8722c67205cf7	secret		MAMKA.md
+8940b2a5bf61708e8802377d31a7214f	secret		PLAN_48h.md
+20ce697953d0e4f8a7635dee22841ef4	secret		20240607000000_create_products_fts.exs
+966376997910762e4a768eeae85624d4	secret		TK_0.md;TK_01.md;TK_02.md;TK_03.md;TK_04.md;TK_05.md;TK_06.md;TK_07.md;TK_08.md;TK_09.md;TK_10.md;TK_11.md;TK_12.md;TK_14.md;TK_15.md;TK_16.md;TK_17.md;TK_18.md;TK_19.md;TK_20.md;TK_21.md;TK_22.md;TK_23.md;TK_24.md;TK_25.md;TK_26.md;TK_27.md;TK_28.md;TK_29.md;TK_30.md;TK_31.md;TK_32.md;TK_33.md;TK_34.md;TK_35.md;TK_36.md;TK_39.md;TK_40.md;TK_41.md
+7396747eb3761fcc302f764ec858b106	secret		COMPLETE.md;GOALS.md;PLANS.md;PRISMATIC_ANALYSIS.md;REPORT_1.md;SCORE.md;SUM.md;TRAINS_KORCAK.md;TRAINS_KUCHYNKA.md
+9d5297035ff1df390bb61ef9e6e077ba	secret		BASIC_REPORT.md;KONICA.md
+f6bd44b18c88bc83f896d8f0d6d7c9e3	secret		DOUBLE_BIND_FALACY.md
+b5c783286513a22bd15bfd543e48897b	secret		one_pagers.ex
+819cb9161e98d020eea54235e4e8159d	secret		ANSWER.md;README.md
+69978445bec67bf50bc47dca9e083798	secret		ANALYSIS.md;CONVERSATION.md
+5a8fc3731f95a62a9f875da38729f069	secret		ANALYSIS.md;CONVERASTION.md;LI_ANSWER.md;RESPONSE.md
+63c352c2034375e9d8cc14a6e9b71a9d	secret		versions-trail.ex
+6fa468b20599b3f85fca47c3d00aa32e	secret		generate-object.ex
+639cde4c75b8c6418161ea655832dcd0	secret		TRANSCRIPT.txt
+b636fcca4c3e23ca472ad5f3a953bb26	secret		DISCUSSION1_ANALYSIS.md;DISCUSSION_1.md;OSOBNOST.md;REPORT.md
+d62e9be7632825eeeaf180c96ea785e0	secret		META_PROMPT.md;TDD.md;traits.csv
+c1a5f28158a0ecc764757abb2de0465f	secret		CONVERSATION_1.md;CONVERSATION_QUICK.md;GROUP_DISCUSSION.ex;PERSONA_ANALYTICAL_FEMIST.ex;PERSONA_VULGAR_GRUMPY_MAN.ex
+e5538bb458f3cf2d1b2e4eb4506697e3	secret		content-editable-2.md;content-editable-3.md;content-editable.md
+631074b150b6d4dd03cfa35e52a80706	secret		CHARACTERISTICS.md;COMMENT_1.md;COMMENT_2.md;FLEXIBLE_CONTENT_SYSTEM.md;NLP.md;ORIGINAL_TEXT.md;OVERVIEW.md;PERSONAS.md;RESPONSE_ANALYTICAL_DESTRUCTION.md;RESPONSE_COGNITIVE_MANIPULATOR.md;RESPONSE_CRITICAL_THINKER.md;RESPONSE_PERSUASIVE_POLITICIAN.md;STRUCTURE.md;SYSTEM.md
+6d113b62e3533e17e5361b50326800b3	secret		APPLICATIONS.md
+5fc39d1f5c6710b9d77483574db77ca0	secret		PHarma4Dummies.md
+1420dbd6f09f413a2a402a32c7823e9f	secret		collapsible_component.ex;components.ex;datetime_component.ex;elipsis.ex;inputs_component.ex
+7b6e6b90629077b3b7afc616aa399d01	secret		sidebar.ex
+dc45c86b8e538876a8a1783d490d6d74	secret		create_products.exs;create_products_fts.exs;products.ex
+7cd8ff67dc4f7d80398f697bf67af645	secret		HOW.md
+43fec7709b38baf053f3282f5c824a17	secret		.zshrc
+4cacd0127d433a42faadf058a6ad50db	secret		INVITE.md;PRIVACY.md;VERIFICATION.md
+7f3120da32a601e94be301d755f083fc	secret		nesetd_embed_many.md;prompt.txt
+2a49074c26127ead78c38ca68ff577d4	secret		PROMPT.txt;SMLOUVA.md
+74d58a7dc69f599daccb21ccc5781dbf	secret		neco.bin
+7f1bb6658cafb2e004da8c03a7584ad1	secret		prima-plus-job-post.md
+7bb38fc1460996c4093db32da0ac54f1	secret		tailwind-apply.md
+d3c44e5c49c450ef7ea267fd29ed5899	secret		ACTOR.md
+948bc6bc3c1acb07456ff70e7509d590	secret		BREAKDOWN.md;DETAILED.md;WRAP_UP.md
+b5dcad27afbdc7e98a333345fd04e37b	secret		EURO_TRASH_GIRL.md
+3293c0856a3afdbcfdde1a6451736dc7	secret		pre-commit.sh
+771e02143d0235032a1791b9ff5d7de0	secret		CCA.md
+971759e3827a0678413c19cc5dceaf54	secret		ABOUT.md;BIO.md;SUMMARY.md
+a9e3ec7fe397d38086f6c223b86ce9e0	secret		crisstal-query.ts
+0890eb55631c583070fd400775a9336a	secret		causa-huawei-vs-cz.md
+b1f0f7c9594c551741337b014f04c0ed	secret		main-with-meilisearch.ts;main.ts
+998647c70f7981cbfdf77f6bf1fc7317	secret		gistfile1.txt
+2b3dcfc7613dcec309ea42a046ff7160	secret		gistfile1.txt
+e8b75e513322bc927cd82cc847a085c2	secret		.zshrc
+04175e728971fab77649fc0fdd58db9c	secret		gistfile1.txt
+418c8095adf7f162caa805086a14dcc8	secret		query_stream.ex;query_stream.md
+bfb6d68ff41240ada8963e8d3eaec0f8	secret		crawler.ex;gistfile1.txt
+e7e888e9605ea9235cd79cd92e9a6510	secret		orders_parser_v1.ex;orders_parser_v2.ex
+fb3cd86c83c4018613cd17759971e444	secret		greetings.csv
+3e7efffb89870a4efda11181a53eca63	secret		downloader.ex;importer.ex
+b7e55319bf9905068018e8040ef76b48	secret		lib.rs
+50276e756b7e3ff594caa5e682df43fd	secret		opcodes-long.txt;opcodes-short.txt;prompt.txt;quadratic_equation.txt
+86f1861ea3ee8488b06cbda4daa8bc0b	secret		allocate_component.ex
+0c3fb3204a511973b98928d7135aec5a	secret		bills_controller.ex;pdf_renderer_component.ex
+3192f2043bd4543307559416edd6cff7	secret		barcodes.ex;shelf_controller.ex
+5107565e56b43c82b278574de2bc1b12	secret		geocoder.livemd
+512311742966ab2d2ddf5432d10471d5	secret		REALITY_CHECK.md
+754e0ada5fcf63a4048d55f49d6738a6	secret		importer.ex
+d3a7067f825ab9805a901a06588d343e	secret		exporter.ex
+1bc487dec9eff407c53df69e3df9d7f4	secret		exporter.ex
+8aaf68f198109a6d239415e924d27e55	secret		exporter.ex
+6f9d52e0e00240944d12dddb323bfbed	secret		exporter.ex;products.xml
+5e8961947956cf616fe92ca82659466c	secret		test.txt
+8d77c061916d62b96d0402c4af1db11a	secret		shoptet.ex
+08bd4aad3d24e05efff6c36060d80c45	secret		effective_set.py
+5dba682898f37d061f8b5426404977c4	secret		code.ex
+2886c69b87e19d4451211d77f018c5cd	secret		index.html;index.old.html;main.rs;main_legacy.rs;start-camera.js
+683637f9b7a7606d3e96a685114586ce	secret		enum.ts;main.ts;offer.json;types.ts
+75c05d18215285de6646a772941f69b0	public		keybase.md
+ba13fe3b863444c01a925056f3d2b67c	secret		_tasks.md;architecture.md;c10k.md;team.md
+0fc5585a4017b2c14b9dcca6d8b07558	secret		xvideos.ex
+d8c7e13e80f3319d795806dc3af60961	secret		citaty_net_client.ex
+a0a0f09f6109b980afd2f6ccc29baedb	secret		babis-quotes.json
+a17e3aa699733e0ef56e2533342c0cdf	secret		crystal-clear.txt
+27d1769ae308c329b52173fc1d69b211	secret		Version-1.md;Version-2.md
+71e0883ff4ad78c7a3fab8a843697bf8	secret		SONGS.md
+cc6bb4ebbfd2a1b3c0c36f291bc257ef	secret		music-based-analysis.md
+2c28b92974fba50109a9c48fd1d29f8e	secret		app;log.txt;tree-bin-dir.txt;tree-root-dir.txt
+4da6a6557e056988c964aa788ac9424c	secret		okinawa.md
+8f72d057a6f32034eff2c4748453355e	secret		rest-api.ex
+a2aa5a0ed494c5badb9d7067ef14c689	secret		outdated.txt
+3ec4a27db1747c65e3c7b100d1d3838d	secret		calculator.exs
+d714edc04de74e27012a8e02fb8cd14b	secret		client.ex
+936197a3dc8197bf97dc92c5c47c12e1	secret		MySQL-to-PostgreSQL.md
+3449b11935fa40ac0c13f77bbd82438e	secret		solana-phantom.js
+3feeeba1ac7c87f886dcdb8462043b99	secret		data-and-percentage.csv;data.csv
+437883da6d717793a6dda80a2246f395	secret		accounts_stats_30days_view.csv;accounts_stats_30days_view.sql;accounts_stats_7days_view.sql;accounts_stats_view.sql;data-sample.csv
+233af479b235975dedf73d5f8afcaa1e	secret		korczis.sql;zd.sql
+9155cf21bff5277bb76b7b8c30546428	secret		statistics.sql
+9abe6a6613742bce8e0f70e98e6374d0	secret		poor-mans-analytics.sql
+ecdc5d13f49460b8e361c25d6f2a9cd7	secret		access-db.go
+a38e143df1e9a8ef864085fe74d5b020	secret		generated.sql
+594d8c09146132a1cec55b823781f53f	secret		future-proof-payload.json
+11774c677e8d2091f75bc6a42c0add86	secret		context.go;logger_test.go;output.txt
+706576e722628c60f96a6fd49250528b	secret		listed_nft.go;nft.go;nft_collection.go
+98e85fc0feb4f2617c374e7413e98d9e	secret		listed_nft.md;nft.md;nft_activity.md;nft_collections.md
+06dda7ddca20ce037cb1f1f6e3bd01ab	secret		Deployer.md;deploy_dev.sh;deploy_production.sh;deployer.sh
+614cf57cfaf52f3c341b83fc43daa523	secret		base.go;generator.go;math.go;models_testing.go;random.rs;randomize.go
+12d909602e6de3708017e5f181e4b201	secret		model_registrator.go;randomizable.go
+e74420610fc8b1ded61c1541ffd5404d	secret		API.md
+5fc7c83d2fd033538b571ebe6ac5d98d	secret		kalkulacka.cs
+2cf13027b063163e6732809f2ec9dcdd	secret		kalkulacka.cs
+9081ac3bec80640ca828fb0ac9357bb0	secret		kalkulacka.cs
+da6c9056639b507f3123e2607d2d4009	secret		config.ex;output.txt
+fdff9449d09aa173428b28be104e50c6	secret		convertor.rs;loader_csv.rs;output.txt;score.csv;score_schema.json
+f4ec144b784891d87997bb99d6423e6e	secret		markdown-lint-output.txt
+10b7caf24fa220c3a9b03ebcf2505060	secret		browser_data_readme.MD
+293fccd4d88e7aa92c117697302b1315	secret		filtrovani_karet_v_kiwi.py;output.txt
+54f04a97db6b1726209362691db2afc8	secret		printer.cfg
+efb192f167301e5b3f8b241b18383a3d	secret		fix-fero.md;moonraker.log
+6f09143c1fb3592f73ab2bbda2421a8f	public		configuration.nix
+ad184dddf585b9c8f0015d96742a3c14	secret		.tmux.conf
+abe1e473d34abef19c1d62f5cd35e9b6	secret		femur-rtg.txt
+60118912009aba4d5eff326e1d7ed0a1	secret		start-octoprint.sh
+f8c1956bfe01afa975dd0f0f0fc21036	secret		Configuration.h
+74b09643f08661b5c3fe0e0263409c32	secret		Configuration.h;Configuration_adv.h
+82c735a4b099544c90910ae433213f21	secret		cargo-tree.txt
+8c7724484b523dee15fd634eafad4032	secret		download.js
+753fc8f391b443767fd454fe909e7802	secret		AuthKey_2HZ8F78KJU.p8;AuthKey_7PU3GC6D72.p8
+fb08712434f7f38426099ee713c715d7	secret		output.json
+b811fa3fc1da92998db0ab9f4b6e73a5	secret		dmesg.txt;lspci.txt;output.txt
+32708c28c83541388fb9daf8b3f2246d	secret		Precompiled.zip.txt
+4533dc209cdc67c6907fb45a372592ba	secret		hydra-log.txt
+491565cee29b522569485827b5e9abb9	secret		log.txt
+25ddc71786f497c6fdf2d8dcd37262c4	secret		log.txt
+c9d9fad99259f2e3b370178c8b84ffc6	secret		routes.ts
+b025d7b1999884caa26023f53168b865	secret		browser_handle.js;browser_handle.ts
+2cb296c41a8abf73d17ccc6e4ec8ecb1	public		output.txt
+1ce3da6db9aa7ffd39e9519eb2f21c21	secret		mrdat.md
+e9266d87f02d59df6f785b0696eb2fd5	secret		maugli.js
+305ca2b0f08691b6da829bf8f643beff	public		keybase.md
+3ba1e8ceaf1646ba7124173379d5f058	secret		efibootmgr-v.txt
+8e268176f44155db7dc77a5cbf32c2d3	secret		grub.cfg
+019ae807feb6f3f4235f1353a0d46f05	secret		lsblk.txt;mtab.txt
+37fa0f0335cdaefb05c75103eb4aa80d	secret		fdisk_md.log;fdisk_sd.txt;fdisk_vg.log;lsblk.log;lvdisplay.log;mdstat.log;pvdisplay.log
+bde8fe8aaa050b87d2fc56e089dc74ec	secret		mdadm.conf
+851c29114c681f2b5687be61ef71a1e4	secret		NOTE.md
+ecde3666e2ce93f38a17bcc5752819f1	secret		jerevan-0.md;jerevan-1.md
+8522d3e92a167e2495bf4b248c9e2fa8	secret		unit-files.txt
+7b01e4b169447d76a4c468f5dcfe41b2	secret		dashboard.json
+e780628761714fee644223de2a31ef11	secret		id_rsa.pub
+df56771d3e842a89f87b35b6abbce39e	secret		easy_link_tx.c
+f8dd8438f399f70c3f1924524623884d	secret		registers.txt
+0ae8aced514d482f85afa694dd4e9256	secret		config.h;log.txt
+b3451d01a184808565d95367912f90b5	secret		output.txt
+cb9872643293fac1f26db7ac554b68cc	secret		registers.h
+e6b85c30e03356ad34d7f7e21b33e68f	secret		funcs.rs
+3436f58ba049fafe5137f1f518e20397	secret		FLOATS.md;log.txt;test.es6
+29965635e1072d3510e8323ac7685f68	secret		CMakeLists.txt
+be7c67244336a95777620ec6585db225	secret		run.sh
+5bc5da158ee5c45a9000ed49b5f203c5	secret		cli.rs
+614cafd0965581dadf6d74968f241655	secret		run-docker-instances-private.sh;run-docker-instances.sh;stop-docker-instances.sh
+dea92188c27b922d2282d81296c2ad20	secret		primitives.diff;primitives.es6
+38401e00df94b62d51f07f3a8fa017e2	secret		bn.es6;debug.es6;example.es6
+ce2de92155a1683f2bc5962e4b22cbff	public		test.js
+d350a321023c74fc472dc14d80ed6ed3	secret		mesh_test.es6
+ad7b263d35c0628ec551cf0bebca8a81	secret		run.sh
+0b1334731f4410d65db346426a8cf4b1	secret		config.json
+a0dc4fea4a73b4f496b5b651394bd4be	secret		change.patch;output.log
+8ea3d3e567fe40554fb832b386de6cc6	secret		configuration.nix
+4c4b16fc82c896cb4f4f8220a7b8bc9d	secret		journalctl.log
+43e58288e9ae3d2072485537de0ba7eb	secret		log-2zeros.txt;log-3zeros.txt;multiverse.es6;multiverse.js
+8124f081c72066c9c7b38034288ed01c	secret		log.txt;multiverse.es6;multiverse.js
+0689e7a5cd3d137115c10996b18af0a8	secret		work-2018-06-05.md
+a3460bfb05838c7cef747e345208b1ca	secret		consensus_template.es6
+f4469a428c75a621402ed385c3556110	secret		issue-template-answers.md;issue-template.md
+2394a65d47ff2d13f1670a8c13d60e68	secret		bcnode-issue-223.md
+8522185cf08425221322f97e35c65b58	secret		block-consensus.md
+c0148ba6c5afe135bd3e27d088fb068e	secret		DOCKER.md
+cb6f7b0be2a5dea6a386fc498ef21e97	secret		alg.es6
+0256034c1ff76c86ee5c0996efdf4521	secret		poed.js
+521361453ef8ceec51a634f5869ea9e1	secret		miner.log
+8280a7d90e093b9acf15cebfa4b0bf51	secret		miner.es6
+8d59435e2aa16df886710f3eff332484	secret		notes.md
+0ca16690214f6d9acea3900a3c260a9e	secret		docker-error.log
+ebac3d411a120e92da72046beb3ab85e	secret		whatever.cs
+f8cea1770728ae749e9fbebb731b8da3	secret		test-p2p.js
+258952bff7b1b171756554c2947387ed	secret		node.es6
+0ca131e43943b07605784aeb298604fc	secret		crash.txt
+f3f05a21cbe0a358099770a95ed2b783	secret		yarn-error.log
+faf82d98b60a7107fb0828d50afc1520	secret		id_rsa.pub
+364e9576da5145870cf0cbed505f2d07	secret		log-bcnode.txt;log-iristest.txt
+50c0c58d8b47c088890d1413c5a6e2cc	secret		npm-run-doc.log
+0d35658644c8b2c05da9c262b3f5c4d7	secret		CHANGELOG.md
+82d9ae10303d23df5c7c116bc5e3be10	secret		cargo-clippy-log.txt
+8f493b5f84ad409f88e475870fbc85f8	secret		buil.log
+d21f7696fd53c03c5b691484911a7208	secret		id_rsa.pub
+ddc41ec71cd460e6fd434190bc397c34	secret		build-error.txt
+5bdc63844746c7ea694e7a94d4404107	secret		knihy-cpp.txt
+9af60c005f897bbaf7d55255870cda14	secret		deserialize.rs
+6b45b83621760c982b7db7cbdab59287	secret		.env.sh
+b2be31cdec0edf9e2d1a0b01ec0fd6d7	secret		.env.sh
+0ded5aadf1a151dfd166070f8f9a9b1d	secret		codec.rs;output.txt;stream.rs
+ebe7e934ce685cf3ebc3bad4bd952371	secret		oddity.md
+2f1b1ad496dc42d89d1375cbd98f47c2	secret		main.rs;miner.rs;output.txt
+3ddf29848a3e83b1ee4803f9ecbef5ca	secret		metadata.json;output.txt
+19e3f82772cb3d52e816ddfb0222eaa3	secret		swagger-output.txt
+79c715d70ea48b0055fa888b78ccacde	secret		ruby_ntohl_ntohs_htonl_htons.rb
+8bf3df7577ba3b7344b2c49861f83f84	secret		output.txt;unix.rs
+24b6c64776e8ec97f79d61ea30da8e59	secret		dialyzer.log
+032ff2be3e3b2d513d5b88d3bc6568ac	secret		PROGRAMOVANI-VS-CAS-VS-ZKUSENOSTI-ATD.MD
+7ec27f3514605ae3d2d4aa2d203f43b5	secret		poloniex_order_book.ex
+768f592da26f04ba6fd6452e3c871654	secret		code.diff;full-tweet.txt
+b7c2f864722c4fc9525f25b8d20d63a0	secret		fuck-dark.txt;fuck-light.txt;zeman-dark.txt;zeman-light.txt
+e6b11e61001bc4c5a1df0ca2cdae30bf	secret		call_func.ex
+87e484bc8081532e71556c8a055596ac	secret		validate.log;webapp.res
+b325f3df8507b128fb037c991d50fcd9	secret		text-1.2.2.2.log
+ec534049f20cabd30fd973eec605234e	secret		upload.log
+03432dccbfe75ee578e002b9bfbb88e3	secret		test-log.txt
+cd54d6c0fd187c28812f5929b9909a92	secret		error-syncProcesses.txt
+84cf83ad1d28216d07e68c2df2b8b161	secret		syncProcesses-error.log
+023797d43c279476aafd06ac258ea8fd	secret		Navbar.elm
+80dfba118b42ce9b2252d4d2f3253e52	secret		crazy.c
+9b3c8449c1f8cc5d008f6bec560df67d	secret		Home.elm
+ed88388c2188fd39550d1b0a49a36448	secret		error-elm.txt
+9086babec997892821cbdb460afb4188	secret		parallel_streamed_get_all_reports.rb;streamed_get.rb
+b1eb3c58aa552de48f90b7039c35ffaf	secret		users.rb
+9ff412c249e271a9f20d1c41050dcf14	secret		rtl_433.txt
+76e795ff450f74e5caa3590b2edaceb8	secret		one_page.rb;output.txt
+926a673757b154402ce756d394cd20eb	secret		motd.sh
+3ec5a75e1b6fccadd0211235103572f1	secret		bash.log
+2edac1d90fae86daa6906b31fe60ab0c	secret		sli2dli-test.log
+3661590914bc91fee5a777c3cfcae9cd	secret		error.txt
+395551fb9b2137b6dd76b13e7a950aff	secret		another_dry_run.rb;example_dry_run.rb;output.txt
+15c7de572fac4c301181450acb7aba2a	secret		csv-lines-count.rs
+895f9d790ea0e9deebd01b2e8716882c	secret		streamflow.md
+21fa8df18df0ccc256e075281e277dd7	secret		gistfile1.txt
+5f67e9a31b8f45e572b1a994a5c68315	secret		example.rs
+ba27c5c544fa8268973a83bbe9653c2b	secret		WIP.log;usage.txt
+15120bedb3c0828d425552c43e4a228b	secret		du.log;fs.log
+5f82423c7aa2470751c96e3892f7728d	secret		errror_fs_readdir.rs;orig.rs;tree.log
+bff0db3a5f4be873c2a8fbef8ccfe822	secret		hruby-reduce.rb
+21f7ef4ba24be6ff2782959c305789d7	secret		webapp.log
+3edd19b83fc91b46ef36efd81f76c40c	secret		provisioning_brick.json.erb
+fb4baa14ff04f5a7897c31a3fd726795	secret		error.log
+4d32af4d09615644e93727ccfa11c581	secret		build.txt;build2.txt;client.rs;ouch.txt;rust-libcouchbase-crash.txt
+c757628bd2444623dbeb93cc4cb2670a	secret		rust-libcouchbase.md
+c74bcb31bfd5bf7016033453df9aa545	secret		user_brick.rb
+4b1ca278816cbdeeb3a9d053d5e07edc	secret		CollectSegments.rb
+2d81610dcf70d74bf553db2afc4a9997	secret		lcm2-release-brick.txt
+c5f982f297d6e7718a8791a2afcb7ef2	secret		gooddata_datawarehouse_problem_java.log
+3c75b8d53add2f6b4518625696142279	secret		gooddata_datawarehouse_problem.log
+0106310904d3cdb08b4f4cad72455d55	secret		lcm2.log
+e508a5a519a5662caae7eaf7b2b25945	secret		output.txt
+382f6ee28e6ea2e621729c246b190dc9	secret		PR-792.rb
+289310cf7c8b88060474754cca04bf7f	secret		error-release-brick.txt
+1be81346069e50a80bb6f952cfa5512f	secret		elastic-export-firmy.sh
+4e2b4926e4d30b01c356ada42abc5195	secret		elastic-export-csv.sh
+104dff4e1ed4eeb53b5f097dc9ba900d	secret		Gemfile;Gemfile.in;sed.sh
+b59bccf3a93d173c25e674fbefbd7454	secret		crawler.sh
+961cd908d6c65df59c3c3bd0b79bcd1e	secret		docker.log
+6fa8936bbf3c8aed61ce09536342538f	secret		docker-gooddata-ruby.log
+1c18b5284fcad174ae06e3954dee948d	secret		another-push-refs.txt;branches.txt;gerrit-log.txt
+0b60a282b9d758cf544aba5a566980a4	secret		release_brick.diff;release_brick.log
+b338ada3eb2a1847659bfd01de0eb47e	secret		example-channel-1.rb;example-channel-2.rb
+7fc4a9e64c504030dbe56e15f2ebb464	secret		provisioning_brick.rb
+3e572d3a951b93d44deb73d55374bac8	secret		integration_spec.rb
+6b6322a7f6949220695cf7a68a6fd597	secret		provisioning-output.log
+0c7fcc8aa83709ac7c506a2b11c77312	secret		HADI_KOD.md
+98b8e5bbeb2385d486eaa5d52e64efd2	secret		dashboard_demo.rb
+04e59f742cc39ca2251d8c398037022f	secret		worker-log.txt
+b1d75560471011b2f67c5e6e78beb6b6	secret		params-provisioning.json;params-release.json;params-rollout.json
+aba179ea47ff5e242ed2c273d1c657d6	secret		phantomjs-sreality.js
+375c020f92b1f1f97b656429c14c0daa	secret		result.json
+bde282fc13a3e61fa6b53f0ef4b84c36	secret		example-array-test.txt
+85204400d904ee4141eb11fe487ffb3c	secret		merge_params.rb
+fbbd99db48ba1f31f5805708fa924200	secret		keys.rb
+a6d4d06126de0225f77105d282f60e61	secret		hashie.txt
+6edd7754784ba950aa3b864becfbf956	secret		lcm-architecture.txt
+993a8ebcbb771d005dad1032c598b143	secret		zd-math-updates.log
+db27ef7e1f826dcec3fe78d25b6c35b1	secret		admins.graphql;attributes-usedby.graphql
+7aa3ce1c41d832c30775e632e7d9adb4	secret		log.txt
+1a65dbbe41148457e56f44e7c54c82d4	secret		Gemfile
+fd67857a7ee1624535b380066e09d2dc	secret		provisioning_brick.rb
+b49239c1497ffb9e80ae35609738682d	secret		projectId.json
+43396aee724912bcc21ff2989621762b	secret		auth_controller.ex
+547236a4c53f56676705c9d7639f8223	secret		webapp.json
+f5370e2755e401736c0ee1c3cf79ad27	secret		README.rst
+4041aa250af35e40ed333d3ddcc83d29	secret		test.txt
+4c7261a5601c13838ef8cb1c487234b6	secret		test.txt
+d44d219efaf0e52f78cd590d1e63eca8	secret		ssh-config.txt
+d620d95895be7c7b819b26687750c224	secret		cargo.toml;serde.txt
+bb9df1500ae45c49088ae82ddb36dd36	secret		request.json;response.json
+5551c6844c30909c40320edf795008c1	secret		ssh-config.txt
+3fda8b8d155271380ec0b30e38c63856	secret		caslava-1.8.7.rb;caslava.rb;caslava_chain.rb
+d94d779284524248ae68c669c2047c41	secret		output.txt;tma-151.rb
+cd2f00493c61747927182903a0c050cf	secret		gauc-rest-benchmark.txt
+73c23488dec615dc479a349ace65f9d3	secret		phoenix-error.txt
+72668a58abd5a32814599a040d537c2b	secret		instance.rs;output.txt
+d508464024a7be35c772c7ffc9018da8	secret		coucbase-folk.txt
+69d8936dc4bc41fbf99ee92ab0dc632f	secret		error-sync-send.txt;instance.rs
+4be5da5f8df07ea0ea183d943b05beb5	secret		error-threads.txt
+cdfb7d26b56b4d046ff98d065536f6d7	secret		config.rb
+a8026e7f08ba3d8131fa31a64719023e	secret		linux-output.txt;macos-output.txt
+66f67d7c78c9de5026fd694be89ba18f	secret		client.rs;output.txt;output_enabled_line_293.txt
+2fc90e6e15b4e79df1feb0df719159ae	secret		STEPS_TO_REPRODUCE.md
+13cb940f1e41ee392619a30195b9a658	secret		README.md;build.txt;mix.exs;mix.lock;native-gauc-cargo.toml;native-tree.txt
+7e3ad0aaaf7a847a4de3842f6f43ff41	secret		Cargo.toml;cargo_build.txt;tree.txt
+21b7fc60561e1e8e2aef0ef29575d43f	secret		error-local.txt;error-nightly-verbose.txt;error-nightly.txt
+eefe485e5f375896885837430c3d01c3	secret		log-webapp.txt;log-worker.txt
+3d22ee76d15fdfef5e736de6f96c8f8e	secret		config_segments_part_only.rb
+04228149ffb440078dc9b054eeda174c	secret		version_def.rb;version_self.rb
+74a83fcd45d646ca9d13459112696001	secret		pick_correct_chunks.rb;pick_correct_chunks_svara.rb
+97dd9abae7f7b019fc1598b4572a074b	secret		SLOVNI_HRA.md
+16398f1b59dccb62d5c99980c6d176ef	secret		transfer_label_types.rb
+e7a0b4a4cd6c5b97d4ad4e21e2ece053	secret		microcwler-elixir.log
+a84dab855749c86d25414254f83893d8	secret		Microcrawler.ex
+7d0a798697bc9525b007	secret		.bosonrc;Gemfile;boson-example.md;test_gd.rb
+9d080e3e394ab4329ddc0e386d56b30a	secret		deploy_provisioning_brick.rb
+1bba11490e3e7bfe0df68f4233db37cc	secret		fero.c
+6918e858339712e5e1c1f58ff01b82f8	secret		ensure_titles.rb
+2b68c9205607198c27a1132374b3f45d	secret		Gemfile;folders.rb
+6ca59076a39b0dafd806162e713acf03	secret		git.log
+35ba8a3151926682fa2d4bff943f34f7	secret		lcm-training.md
+f5f98f2a2fc7ccace1947c05491d9353	secret		Gemfile;how-to.md;main.rb
+215ef455cb00941e1849a58d4a2ac08d	secret		gooddata-fs.log;make_deps.sh
+7748ceacda0d30c71192d89b06965bcc	public		bit_arithmetic.rs
+2044d720b0cc922706e6198eccacf2f2	secret		mass_change_password.rb
+be37936c6d84b9c01338d817fdec7e61	secret		oha_provisioning.rb
+c7e307f0220c017de0486a1ed5b79bf3	secret		replace_metrics.rb
+16c565f59f38f5561d2898267e98f9aa	secret		webpack-isomorphic-tools.js;webpack.dev.config.js
+b4c4be91ccbb25aed131f87140691f78	secret		test-tma-93.rb
+635ff854992f73376f55d0f11669ac13	secret		Heatmap.js;functional.js
+26a58af3c35e7828238d0c3fb5e27fa8	secret		auto-logout.txt;main.rb
+c92661134fe854d85e76e2cde34320a6	secret		output.txt
+9da1242a28587eca6dc5f2729ac0a765	secret		execution.md
+16e7c6feb6dd2a3f9ce1	secret		Dockerfile
+cdf330432fa7b4b52aba	secret		Gemfile;_GoodTeensy.md;good-teensy-old.sh;good-teensy.c;good-teensy.rb;good-teensy.sh;lsusb.md
+734f0fe71e773c43fbd5	secret		Gemfile
+dd9947fc757c45eb45ff	secret		OUTPUT.md;RUN.md;vasek-bia-356.rb
+8f8c840a622e96d5f64c	secret		projects_to_be_deleted.md
+bbf279f3c7efb46f9306	secret		MadFinger.md
+4e7ac30ab7fac2bf82f7	secret		README.md;dnsmasq.conf;hostapd.conf;rc.local
+a672635572f02076cc54	secret		release-gem.sh
+42396490b314139f3031	secret		whois.sh
+688383ea6334b725e5c0	secret		ruby-interview.md
+6a55f53cdcc003706e5f	secret		promise.js
+8004790	public		deferred.js
+cc9923bdd664bc63cc5a	secret		proble.js
+3666f9d97acd1333b6e3	secret		scraper.js
+7889284	public		stats-terms.txt
+bafefe7249bcddbabdb9	secret		original.c;ported.cpp
+6780332	public		ember.select2.js
+6738456	public		nginx.conf
+81d28a3098efa7530f06	secret		files.js;superagent_headers.md
+6661550	public		Gruntfile.js
+6060957	public		gistfile1.txt
+36ffbd658ccedbc9aabe	secret		gistfile1.txt
+5587305	public		gistfile1.txt
+82df1c4be95dc050aabc	secret		HOW_TO_RELASE.md
+5547569	public		karel.html
+5280519	public		apollo-aws.rb
+ce58d7900049985bfd91	secret		upload-data.js
+1ff3469e60d604ddc7d6	secret		incremental_load.rb
+605f567cc574f7c9fc5f	secret		bia-221.rb
+bf9d3122dd6678bfaa7b	secret		geo.js
+58382908290117ddb197	secret		geo.py
+c52ad981130f4ab024c5	secret		unknown-dev-server-crash.js
+44ba2a24bf0117038254	secret		bia_269.rb
+9e509ab26b60985ef766	secret		gooddata_dss_ruby.rb
+e5986698f091b290e557	secret		how-to.md
+367008e3f5b2261a6639	secret		error.txt;server-log.txt
+5be137f8a1c6e3e9b28c	secret		base_downloader.rb;pure_ruby_downloader.rb
+274c2c49c5799a9bb19c	secret		csv2psql-guess.txt
+474c2c2456b65b3144e6	secret		transparent-disappear.js
+a8c52005d0e70b5d9214	secret		dashboard_demo.rb
+df34057aaa0f40ec3b53	secret		stats_on.txt
+0b6cc3999970eb40a793	secret		dataset.js
+fa0218fccdfb78db43ad	secret		Gemfile;run.sh;scheduled_emails.rb
+abc406add2490e069397	secret		gradient.fragment.glsl;gradient.vertex.glsl
+81e382f6dbe24a96e7c9	secret		GL_EXTENSIONS
+e3df9216e6b4c58b45f0	secret		.babelrc;Heatmap.js;dev.config.js;error.txt;fragment.glsl;vertex.glsl
+1845cd2bccc25b392dd6	secret		Gemfile;README.md;test.rb
+8b1cfde610c5c0c63bae	secret		App.js;apiRoute.js;api_server.js;server.js
+e458c1fb856a2de28b7c	secret		ws.diff
+f64030db434ee8395d38	secret		grep-reschedule.txt
+9f0b6c5568215ec39ce8	secret		ApiClient.js.diff;Screenshot.png;error.log
+272e6644874dce18a4ef	secret		reduce_factorial.rb
+d7c9dbef8849670cb373	secret		list_datasets.rb
+8c8969a484b85cb5020d	secret		reduce.rb
+795945995fe034eade16	secret		relative-paths.diff
+eb6e7c714d77856b816c	secret		release-tests.log
+73e3f78204169dc76766	secret		log.txt
+c7590a6e87a2e0d053f3	secret		bia_172.rb
+2a895c8c50f269121966	secret		filters_jiri_tobolka.json
+013e083fb6b3eda07fd1	secret		demo.rb
+a23a0d73bc6e3197aebe	public		Gemfile;zd_massive_full_load.rb
+19caa189124c90f3f540	secret		not-nice.log
+252ab7d22370a4fea027	secret		Gemfile;vasek_dashboard_replace.rb
+483099df2a3510f85c42	secret		vasek_mass_hack_dashboards.rb
+88b34db5264d7280fe8c	secret		Gemfile;README.md;a8xVxtDIgdnX.json;vasek_export_import.rb
+e79e0bf31296f3681328	secret		bia_156.rb;output.txt
+52c91319fc5ba483700a	secret		michal_pesicka_hack.rb
+7851ce142eb84a1a7c66	secret		raw-po.js;raw-po.txt
+5b2eba7f1536b121b98b	secret		log.txt
+66a810dec41abaeb6346	secret		sokolik.rb
+cdf34131fe946ed0bf14	secret		bia_sso.rb;output.txt
+234980ec5470127016e6	secret		.gooddata;bia_113.rb;output-verbose.txt;output.txt
+79126be3a2bb49b9e26e	secret		test_bia_77.md
+816b3f48bbf088b6dd51	secret		bia-77.md
+756d582fce6745b9a1bf	secret		bia_118.rb
+32095c784a6f99c88547	secret		morse_code.rb
+caf7f2a9656d0cf2556f	secret		output.md;version.rb
+7881c28eb13cadf2be76	secret		benky_upload.rb
+9d0ebf8f72628eeb3335	secret		bia_34.asciidoc
+a274f688eaf22c270b30	secret		gistfile1.txt
+a7afd163c9b6593af48c	secret		data-dimension.asciidoc
+c8e84e692823acc8d579	public		.travis.yml;aREADME.md;bower.json;client__webpack.config.js;package.json
+e876e6d8bcc2dd9ff7fc	secret		production.rb
+0def12f47d431b8bf4d5	secret		nginx-minimal.conf
+bd537173391ff2db39eb	secret		rwg-cli-output.txt
+e51aa70160f39af9a773	secret		oom.rb
+6bbe365be8933db0760c	secret		change_machine.rb
+16778b97ea0553b808c7	secret		apollo-crawler-extension.js
+f9fea2c1062002c6a715	secret		vasek-list-dates.rb
+763a5442efe0fe5f5e16	secret		mem-usage.rb;output.txt
+b4450708f92e498d677f	secret		ls-l.txt;sfdc.out.txt
+80682a5f58458c3bbad2	secret		blueprint.json
+0bb66edb9cddb7d1ced3	secret		hack-server.rb
+8da36a3644b0bea7fe45	secret		gdc.json
+82a06b0866f83e327c70	secret		karel-metrics.rb
+2e14e0a22c756fe20b6b	secret		karel-metrics.rb
+daaaacf8c4d5afbc9282	secret		bwaa-log.txt
+324a3f9d4d1e593da4c1	secret		gistfile1.txt
+7126a0fcca0f3bdac9e3	secret		log.txt
+1a7d50f31d7de54befbd	secret		nginx.conf
+5bca2911c2d4dcd267e1	secret		raul-schedule-planner.rb
+eaa0d8b0847712c205c4	secret		point.json
+6a52d0a43201c186a047	secret		Cross-Database-Lock-Free-Counter-Id.md
+781b530587000cd1e7c0	secret		iterate-months.rb;output.txt
+cd5ed144e0e412b17a82	secret		zadr-array-init.cs
+b46deb8410777cf42d15	secret		log.txt
+a33878be3a024bb3d564	secret		functions-concated.sql
+4f0854516c09e490a1b5	secret		job.txt
+d01b7361247b2b98951d	secret		mb-prime.rb;output.md
+cd7b8136e0c37be11076	secret		Gemfile;bundler-hack.rb
+83c0a8a1bef2ae38669a	secret		brick-example.rb
+009a8d6dfd62ae6d35da	secret		fleet-sidekick.md;fleet-simple.md
+53983787cd242101abf4	secret		etcd-commands.md
+b6c176df4a117551062e	secret		grache-gd.txt
+9b5bf4302bbea12dcf8b	secret		error-exec.txt
+ad20fb81f9c8ba27dafc	secret		sample-pack-output.txt
+e2e33250e469304121e8	secret		output.txt
+c2d5ee8b33be4acd454b	secret		ls-training-hw-1.md;sample-cookie-eater-v0-output.txt;sample-cookie-eater-v0.rb;sample-cookie-eater-v1-output.txt
+b17fc610a3408cfb33db	secret		stats.md
+0afbe543508c8bac3d81	secret		gooddata-update-token.rb
+2e3d5fe38aed8de78d60	secret		pat-of-rspec.txt
+d8a87b6a737effd2af25	secret		hack-schedule-save.rb
+c56512d6edf5f61aab96	secret		jirka-change-password.rb;output.txt
+d53b669b58acbb4820bd	secret		Gemfile;guilherme-dashboards.rb;metrics.csv
+c4ecfd28e4f3548ab3f0	secret		where-is-speedy.md
+84c18431bf896bd883c4	secret		vasek-fix-date-folders.rb
+cc75e70bdc03342458a6	secret		vasek-list-dates.rb
+e9dfb20b1f14fec10024	secret		vasek-unused-reports.rb
+d2824176f7cb24634160	secret		output.txt;vasek-hack-dashboards.rb
+ac27dfe6d95cfc5a0252	secret		vasek-remove-attributes.rb
+b39b54fbb5e6d6cf2a47	secret		tomas-attribute-used-by.rb
+1d63fe2604dcdcf6121e	secret		ales-find-report-by-title.rb
+7dd10a74b2ff19f85c54	secret		raul-lesson.md;users.csv
+9a17e7e4e0777dfebc1c	secret		.scripts-patrick-webdav.rb;output.txt
+77007ff698b6f42f2f78	secret		rate-limiting-output.txt;test-rate-limiting.rb
+d390c9610aca91880b32	secret		show_token.rb
+3ccd58619876aa1e6a85	secret		request.txt;response.json
+0cab88e90faf131e3322	secret		no_wait_execute_hack.rb;output.md
+a3dea8f80ce8710821f2	secret		extract-headers-for-specific-files-in-csv.rb
+d25a79fe521f6ae8b724	secret		do_with_webdav.rb
+f388fed1e6d711ca67b8	secret		mass_change_timezone.rb;projects.csv
+9ec4291e4f11603b4847	secret		create-metrics-fixed.rb;log.txt
+bcb5d27c4b0e28e336be	secret		create-metrics.rb
+235b0d9cac6493e860e4	secret		my_brick.rb
+114433700a3785758211	secret		mongo-entity.json
+1e36e987a33327fffe15	secret		brick-output.txt
+d20991567199ccfa8dfc	secret		consume_lot_of_memory.rb;many_mamy_ints_in_array.rb
+160a36e170a3e2655fd3	secret		sync.rb
+010265cbeb49d85b11b4	secret		schedule-output.md
+adda89715f0782c1db09	secret		redeploy.rb
+a180a7b56d857ebb33f8	secret		output.txt;show_all_execution_logs.rb
+f3425d28a36c18aba55b	secret		zd.rb
+6fb2aed3068e4534fa36	secret		example.asciidoc
+9600b31c173682e1cab1	secret		hash-samples.rb
+f11ce4b5c30bd491077c	secret		SFPDDailyLoad.rb
+2f7f54c7bd53554f44df	public		_README.md;census_SFOH_2010.csv.md;census_SFOH_2010.csv.sql;cia-data-all.csv.md;cia-data-all.sql;sfpd_incident_2003.sql;sfpd_incident_2014.csv.md
+d353d6cabe8b75e16e53	public		cia-all-table.txt;cia-all.txt;guess-types.txt;sfpd-2014-table.txt
+03ae2ae6d5c1d1e89ebe	secret		gem-error.txt
+921da93e723f19a08dc4	secret		filip-ruby.md
+0a878256779c0c092993	public		dvorak-vyherci.json
+9f9e3c74dfa73054950e	secret		leva_ruka_prave_ucho.rb;ze_seznamu.rb
+2f214b5bdb130cf05b4b	secret		print_metrics.rb;print_stats.rb.txt;write_metrics_to_file.rb;write_metrics_to_file.rb.txt
+219c1f8fa1cfadd1a50f	secret		master-plan.md
+776eff0d061c2f0bd210	secret		skd-new.rb;skd-old.rb
+071147d7618731e0ef55	secret		few-fails.txt
+56f5d309de8050ce94c1	secret		zd_upload_checker;zd_upload_checker_plus.rb
+a127456afdda3df4e3a6	public		rake-notes.txt
+57c324921f68dc155974	public		icmp_client_output.txt
+69bdd24f433dad33b43b	secret		error.txt
+6b6d95d4f6f69c767a3b	secret		new_project_roler.rb
+e84bbacc36107d3457f3	public		traceroute.hs
+9975f1274d631fa97eae	public		taylor2pool.hs
+afbbf4db45bfab91d338	secret		download-dashboard.txt
+c264f2355e25c91d2c5c	secret		infrastructure.json
+acaf53f0da21fcd8805b	secret		brian-gd.md
+4ed2af1552d35e2cfd35	public		ffmpeg.sh
+3cc99b5f616b45b088a8	secret		test-out.txt
+1cfb030d04c8a8f1681e	secret		peacemaker-out.txt
+1cb55d21f9420b126145	public		awk.sh
+31cfc32bb69f3b3d6724	public		typhoeus_connection.rb
+cd8018b7e2253d3351b1	secret		create-ten-users-stats.txt
+6cfd2ac41fbfff3b7f11	secret		test.sh-output.txt
+b5272257a60bbd37a5f8	secret		dk-test66-gem-out.txt
+e6b5467d11e67dcc109d	secret		dk-test666-fixed.txt
+2ef8749f7eba20f4d76f	secret		dk-test666.txt
+2371bd2f64f86b23da50	secret		bundler-output.txt
+9ddc092d4ed3daf06008	secret		example-output.json
+da1d21c0ae4374406ea2	secret		projects.json
+1b99bc3153ed43ed7857	secret		project-users-listing
+7e52899e031652f084ae	secret		users vs account settings
+c90420f4c6a3aaa0e351	secret		rubo cop error 
+e4c0d579184dd9bf2a97	secret		domain-users-listing
+bb5a95736b2a96907803	secret		example-out.txt
+11333135	public		hacked-app.js
+1b012ecb85bbf78f87b0	secret		demo.rb
+d3081e3ebee819c1ea4c	secret		demo.rb;hr_manifest.json;output.txt
+248a75dee6befe3b3904	secret		bia-173.txt

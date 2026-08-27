@@ -1,0 +1,17 @@
+# The 965 gist clones are independent repositories; this repo tracks only the
+# tooling that catalogues and indexes them.
+/*/
+!/tools/
+!/site/
+!/docs/
+
+# Generated caches and local-only payloads
+.cache/
+site/data/*.full.json
+__pycache__/
+*.pyc
+
+# Secrets
+.envrc.local
+
+.DS_Store
