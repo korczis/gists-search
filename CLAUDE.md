@@ -2,180 +2,118 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## What this directory is
+## What this is
 
-`~/dev/gists` is a **local mirror of every GitHub gist owned by `korczis`** — 965 gists, one
-subdirectory per gist, each an independent git clone — plus a small toolchain that catalogues the
-mirror and indexes it into Meilisearch for full-text search. The directory itself is **not** a git
-repository and has no parent project; it is a corpus with a search pipeline bolted on.
+`~/dev/gists` holds two things at once:
 
-- 965 clones · 92 public · 873 secret · ~190 MB on disk · 2 771 content files
-- Content spans **2011 → 2026**; the mirror is verified complete against the API (0 gists missing).
-- Mostly prose — Markdown notes, analyses, due-diligence write-ups, LLM transcripts, a large share
-  in **Czech** — plus scattered code snippets, configs, logs and data dumps.
+1. **A local mirror of every GitHub gist owned by `korczis`** — 965 gists, one subdirectory per
+   gist, each an independent git clone. 2 771 files, ~2.4 M words, 2011 → 2026. Mostly prose (notes,
+   analyses, due-diligence write-ups, LLM transcripts), roughly half Czech, plus code, configs, logs
+   and data dumps.
+2. **The `korczis/gists-search` repo** (`git@github.com:korczis/gists-search.git`, branch `main`) —
+   the pipeline that catalogues, enriches, chunks and indexes that mirror. **The repo tracks only
+   the tooling**; `.gitignore` excludes all 965 clone directories via `/*/` with `!/tools/`,
+   `!/site/`, `!/docs/`.
 
-Treat it as a **document collection to search and index**, not as a codebase to build.
+Read `README.md` for the user-facing overview and `docs/architecture.md` for the pipeline design.
+This file is the operating contract.
 
-## Layout
+## The rule that shapes everything
 
-```
-gists/
-├── justfile                  # entry point for every operation here
-├── .envrc / .envrc.local     # direnv; secrets live in .local (0600, never committed)
-├── tools/                    # the pipeline (see below)
-│   └── ui/index.html         #   local search UI, served with the key injected
-├── index.tsv                 # machine-readable catalogue (generated)
-├── INDEX.md                  # human-readable catalogue (generated)
-├── .cache/                   # generated, disposable
-│   ├── meta.jsonl            #   GitHub API metadata, 965 records
-│   └── documents.ndjson      #   Meilisearch feed, 2 771 docs, ~26 MB of text
-└── <gist-id>/                # 965 of these, each a full git clone
-    └── <files…>              # always flat — gists cannot contain subdirectories
-```
+**873 of the 965 gists are secret.** Anything published — GitHub Pages, a commit, an external
+service — must carry metadata about documents, never the documents. The pipeline enforces this in
+three places; do not weaken any of them:
 
-Invariants the tooling relies on (all verified):
+- `build_site.py public` emits only the fields in `PUBLIC_FIELDS`. `full` mode adds content and
+  writes to `*.full.json`, which `.gitignore` excludes.
+- `just deploy` rebuilds the public payload, rsyncs with `--exclude '*.full.json'`, and aborts if a
+  full payload is present anyway.
+- `serve_ui.py` injects `MEILI_SEARCH_KEY` (search-only) into the page and refuses to fall back to
+  the master key.
 
-- **Every** gist subdirectory is a git clone with `origin git@gist.github.com:<id>.git`, branch
-  `master`. Directory name **is** the gist ID.
-- **No nesting.** Gists are flat, so one `os.listdir` level reaches every content file.
-- Three ID shapes coexist: 7–8 char legacy numeric (43), 20-char hex (266), 32-char hex (656).
-  `common.ID_RE` (`^[0-9a-f]{7,32}$` + a `.git` check) is what distinguishes a gist clone from
-  `tools/` — anything iterating `*/` must apply the same filter or it will count `tools` as a gist.
-- **676 of 965 gists have no description**, and non-empty ones repeat (`Test gist` ×5,
-  `Nabla Infinity` ×2). Never key on description — the identity is `gist_id`, or
-  `gist_id + filename` per file.
-- All working trees are **clean**. Keep them that way — this is a mirror, not a workspace.
+Deployed today at **https://korczis.github.io/gists-search/** (gh-pages branch, metadata only).
 
 ## Commands
 
-`just` is the entry point; `just --list` shows everything.
-
 ```bash
-just reindex          # full pipeline: API metadata → catalogue → documents → Meilisearch
-just catalogue        # metadata + index.tsv/INDEX.md only
-just search "query"   # query the index (accepts -n, -f, -s, --json)
-just stats            # corpus size, visibility split, extension histogram
-just drift            # gists on GitHub with no local clone
-just clone-missing    # clone whatever drift reports
-just pull             # fast-forward all 965 clones (slow, network-bound)
-just dirty            # assert no clone has local modifications
-just meili-status     # document count and index size
-just meili-drop       # [confirm] drop the index; the mirror is untouched
-just ui               # serve the search UI on :7790 and open a browser
-just ui-headless      # same, without opening a browser
+just reindex          # whole pipeline: API → catalogue → docs+chunks → Meilisearch → site data
+just ui               # serve site/ on :7790 with Meilisearch wired in, open a browser
+just search "query"   # shell query (-n, -f, -s, --json)
+just deploy           # publish site/ to gh-pages
+just stats drift dirty pull clone-missing   # mirror maintenance
+just meili-status / meili-drop              # index health / [confirm] drop
 ```
 
-Individual stages, if you need them without the pipeline:
+Stages individually: `tools/fetch_meta.sh`, `gen_index.py`, `build_docs.py`, `meili_import.py`,
+`build_site.py [public|full]`, `serve_ui.py`, `search.py`.
 
-```bash
-./tools/fetch_meta.sh     # → .cache/meta.jsonl
-./tools/gen_index.py      # → index.tsv, INDEX.md
-./tools/build_docs.py     # → .cache/documents.ndjson
-./tools/meili_import.py   # → Meilisearch index
-./tools/serve_ui.py       # → http://127.0.0.1:7790/
-```
-
-Grep-style search still works and is often faster for exact strings (`rg` skips `.git`):
+`rg` is still the right tool for exact strings — it skips `.git` automatically:
 
 ```bash
 rg -l 'pattern' | cut -d/ -f1 | sort -u   # → gist IDs, join against index.tsv
-grep -iP '\tpattern' index.tsv             # metadata-only lookup by description
 ```
 
-### Rules for this tree
+## Invariants
 
-- **Do not commit or push inside a gist clone** unless explicitly asked — a push publishes to
-  GitHub, and 873 of these are secret gists.
-- Put new tooling at the top level (`tools/`), **never** inside a `<gist-id>/` directory; anything
-  written there becomes untracked noise in a real clone.
-- `index.tsv`, `INDEX.md` and everything in `.cache/` are **generated — edit the scripts, not the
-  output.** `.cache/` is disposable; `just reindex` rebuilds it.
+- Every gist subdirectory is a clone of `git@gist.github.com:<id>.git`, branch `master`. The
+  directory name **is** the gist ID.
+- **Gists are flat** — no nested directories, so one `os.listdir` level reaches every content file.
+- Three ID shapes: 7–8 char legacy numeric (43), 20-char hex (266), 32-char hex (656).
+  `common.ID_RE` (`^[0-9a-f]{7,32}$` plus a `.git` check) is what separates a clone from `tools/`.
+  Anything iterating `*/` must apply the same filter or it counts `tools`, `site` and `docs` as gists.
+- **676 gists have no description**, and non-empty ones repeat (`Test gist` ×5). Never key on
+  description — identity is `gist_id`, or `gist_id + filename` per file.
+- All working trees are clean; `just dirty` asserts it.
+- **Never commit or push inside a gist clone** — a push publishes to GitHub.
+- `index.tsv`, `INDEX.md`, `.cache/**` and `site/data/**` are generated. Edit the scripts.
 
-## The toolchain (`tools/`)
+## Pipeline shape
 
-| File | Role |
-|------|------|
-| `common.py` | Shared helpers: clone discovery, metadata loading, whitespace cleaning, ISO→epoch. Everything else imports it. |
-| `fetch_meta.sh` | `gh api /gists --paginate` in **one** sweep → `.cache/meta.jsonl`. The API is the only source of `created_at`/`updated_at`/`public`. |
-| `gen_index.py` | Rebuilds `index.tsv` + `INDEX.md` from cached metadata joined with the actual working tree. |
-| `build_docs.py` | Walks the clones, emits one NDJSON document **per file**. |
-| `meili_import.py` | Creates the index, applies settings, uploads NDJSON in byte-bounded batches, awaits every task. |
-| `search.py` | Query CLI with cropping, highlighting, filters and sort. |
-| `serve_ui.py` | Threaded local server that injects `MEILI_URL` / `MEILI_INDEX` / `MEILI_SEARCH_KEY` into `ui/index.html` at request time. |
-| `ui/index.html` | Search-as-you-type UI: facet filters, sort, highlighted crops, click-to-copy local paths. Placeholders only — it holds no credential on disk. |
+`meta.jsonl` (API: timestamps, visibility, description) is joined with the **file list from disk**,
+so the catalogue reflects what is actually cloned.
 
-Notes that matter when changing them:
+`enrich.py` — deterministic, offline, ~3 s for the whole corpus. Per file: `kind`
+(note/report/code/data/log/readme/config/transcript/markup/diff/other), `language`
+(cs/en/mixed/unknown), `title`, `outline`, entities (IČO, link domains, e-mail domains, code
+symbols), statistics (words, lines, reading minutes, headings, has_code, has_tables). E-mails are
+reduced to domains on purpose.
 
-- `gen_index.py` output is deterministic: described gists first, case-insensitively by description;
-  undescribed gists after, most recently updated first. Missing descriptions render as
-  `_(no description)_`. Descriptions are whitespace-collapsed and `|` is escaped for the Markdown
-  table. Files are written **LF** — the previous hand-made `index.tsv` was CRLF and carried
-  CSV-style doubled quotes; both artefacts are gone.
-- Metadata (timestamps, visibility) comes from the API cache, but the **file list comes from disk**,
-  so the catalogue describes what is actually cloned rather than what GitHub reports.
+`chunk.py` — 17 089 sections from 2 758 files. Prose splits at Markdown headings (code fences
+respected), code at top-level definitions, logs/data into capped fixed windows. Then segments are
+**merged** up to ~1 200 chars, oversized ones split at paragraph boundaries with 150 chars overlap,
+and runts under 280 chars folded back. Merging matters as much as splitting.
 
-## Environment and secrets
+Two Meilisearch indexes: `gists` (2 771 files, full text) and `gists_chunks` (17 089 sections).
+`meili_import.py` drives both from the `FEEDS` table — add an index by adding an entry there.
 
-`direnv` loads `.envrc`, which sets non-secret defaults (`MEILI_URL`, `MEILI_INDEX`,
-`GISTS_UI_PORT`) and sources **`.envrc.local`** — mode `0600`, holding `MEILI_MASTER_KEY` and
-`MEILI_SEARCH_KEY`. Run `direnv allow` once after cloning or editing `.envrc`.
+**No stop-word list anywhere, deliberately** — the corpus is half Czech, half English, so either
+list would silently drop the other's terms. Diacritics are folded by Meilisearch natively and by
+MiniSearch's `processTerm` on the static path.
 
-- `MEILI_MASTER_KEY` is for the importer only (write access). It must never reach a browser page,
-  a committed file, or a log line.
-- `MEILI_SEARCH_KEY` is Meilisearch's search-only key and is the one injected into the UI, which is
-  why the UI is safe to open. `serve_ui.py` refuses to start without it and never falls back to the
-  master key.
+## Environment
 
-## Local search UI
+`direnv` loads `.envrc` (non-secret defaults: `MEILI_URL`, `MEILI_INDEX`, `GISTS_UI_PORT=7790`) and
+sources **`.envrc.local`** — mode `0600`, git-ignored, holding `MEILI_MASTER_KEY` (importer only)
+and `MEILI_SEARCH_KEY` (the browser). Run `direnv allow` after cloning or editing `.envrc`.
 
-`just ui` serves `tools/ui/index.html` on **http://127.0.0.1:7790/** (`GISTS_UI_PORT`) and opens a
-browser. The page talks to Meilisearch directly — Meilisearch answers with
-`access-control-allow-origin: *`, so no proxy is needed.
+Port **7701 is taken** by another Meilisearch on this machine (v1.10.3, index `evidence`) — hence
+7790 for the UI.
 
-Features: search-as-you-type (120 ms debounce), visibility chips, extension facet built from
-`facetDistribution`, sort by relevance/newest/oldest/largest, an "indexed body only" toggle that
-filters out the 13 metadata-only documents, highlighted content crops, `/` to focus and `Esc` to
-clear, and click-to-copy of the `gist_id/filename` local path.
+## Site
 
-Two things to know:
+`site/` is one page with two backends, differing only in `config.js`: the committed file selects the
+static MiniSearch index; `serve_ui.py` generates a local one carrying the Meilisearch URL and search
+key, which unlocks full text and the Files/Sections toggle. Tailwind 4 + Flowbite + MiniSearch are
+**vendored** in `site/vendor/` — no CDN at runtime.
 
-- Port **7701 is already taken** by another Meilisearch (v1.10.3, index `evidence`) on this
-  machine — hence 7790.
-- Highlighting uses private-use sentinels `\uE000` / `\uE001` rather than `<em>`: the response is
-  HTML-escaped first and only then converted to `<mark>`, so gist content cannot inject markup.
+Highlighting uses private-use sentinels `U+E000` / `U+E001` instead of `<em>`: the payload is
+HTML-escaped first, then converted to `<mark>`, so gist content cannot inject markup.
 
-## Meilisearch index
+## Known gaps
 
-Live and populated: **2 771 documents** in index `gists` on the local instance.
-
-Connection is read from the environment — `MEILI_URL` (or `MEILI_HTTP_ADDR`), `MEILI_MASTER_KEY`,
-`MEILI_INDEX` (default `gists`). **The master key must never be written into a file here.**
-
-**Document = one file**, not one gist: a single gist holds up to 115 unrelated files
-(`8a974e3ac7111c8365ec36ade03afe3c`), so per-gist documents would destroy precision.
-
-```
-id           <gist_id>__<filename>, non-[A-Za-z0-9_-] replaced with _,
-             suffixed -2, -3 … on collision (Meilisearch primary-key charset)
-gist_id, filename, extension, description, visibility, url
-created_at / updated_at   unix seconds (sortable) + *_iso strings (display)
-size, n_files, has_content, skip_reason, content
-```
-
-Settings applied by `meili_import.py`:
-
-- `searchableAttributes: [description, filename, content]` — order is priority, so a description
-  hit outranks a filename hit outranks body text.
-- `filterableAttributes: [visibility, extension, gist_id, has_content, created_at, updated_at, size]`
-- `sortableAttributes: [updated_at, created_at, size]`
-- `stopWords: []` — deliberately empty. The corpus is mixed Czech/English; either language's stop
-  list would silently drop terms from the other half. Meilisearch's default normalisation already
-  folds diacritics (`muchomurka` finds `Muchomůrka`).
-
-**13 files carry metadata but no content** (`has_content = false`): 9 over the 1 MB cap
-(`faf25…/*.topo.json` up to 7.0 MB, `491565…/log.txt` 3.6 MB, `11129552/yelp-better-listing.json`,
-`43e582…/log-2zeros.txt`, `375c02…/result.json`) and 4 binaries (two PNGs, a GIF). They remain
-findable by filename and description — raise `MAX_CONTENT_BYTES` in `build_docs.py` to pull them in.
-
-Re-running `just reindex` is idempotent: documents are upserted on `id`, so renamed or deleted files
-leave stale documents behind. Use `just meili-drop && just reindex` for a clean rebuild.
+- 13 files carry metadata but no content (`has_content = false`): 9 over the 1 MB cap in
+  `build_docs.py`, 4 binaries. Raise `MAX_CONTENT_BYTES` to pull them in.
+- Classification is heuristic. An LLM pass would attach as extra fields on `documents.ndjson`
+  without touching the rest of the pipeline.
+- Re-running `just reindex` upserts on `id`, so renamed or deleted files leave stale documents.
+  `just meili-drop && just reindex` for a clean rebuild.
