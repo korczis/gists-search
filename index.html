@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gist Mirror — search</title>
+<meta name="description" content="Full-text search over a mirror of korczis's GitHub gists.">
+<script src="vendor/tailwind.js"></script>
+<style type="text/tailwindcss">
+  @custom-variant dark (&:where(.dark, .dark *));
+  @theme {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  }
+  mark { @apply bg-amber-200 text-slate-900 rounded-xs px-px dark:bg-amber-500/30 dark:text-amber-100; }
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='14'>&#128269;</text></svg>">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased dark:bg-slate-900 dark:text-slate-200">
+
+<header class="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-700 dark:bg-slate-900/90">
+  <div class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3">
+    <a href="#" class="flex shrink-0 items-center gap-2">
+      <span class="grid h-8 w-8 place-items-center rounded-lg bg-slate-900 text-sm font-bold text-white dark:bg-white dark:text-slate-900">G</span>
+      <span class="hidden text-sm font-semibold sm:block">Gist Mirror</span>
+    </a>
+
+    <div class="relative flex-1">
+      <div class="pointer-events-none absolute inset-y-0 start-0 flex items-center ps-3">
+        <svg class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 20 20"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/></svg>
+      </div>
+      <input id="q" type="search" autocomplete="off" autofocus
+        class="block w-full rounded-lg border border-slate-300 bg-slate-50 p-2.5 ps-10 text-sm text-slate-900 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/40 focus:outline-none dark:border-slate-600 dark:bg-slate-800 dark:text-white dark:placeholder-slate-400"
+        placeholder="Search titles, descriptions, outlines…">
+      <kbd id="slash" class="absolute end-2.5 top-1/2 hidden -translate-y-1/2 rounded border border-slate-300 bg-white px-1.5 py-0.5 font-mono text-[11px] text-slate-500 sm:block dark:border-slate-600 dark:bg-slate-700 dark:text-slate-400">/</kbd>
+    </div>
+
+    <button id="theme" type="button" title="Toggle theme"
+      class="rounded-lg p-2 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-700">
+      <svg class="hidden h-5 w-5 dark:block" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1Zm4.24 2.34a1 1 0 0 1 1.42 1.42l-.71.7a1 1 0 1 1-1.41-1.41l.7-.71ZM17 9a1 1 0 1 1 0 2h-1a1 1 0 1 1 0-2h1ZM4 9a1 1 0 0 1 0 2H3a1 1 0 1 1 0-2h1Zm1.05-4.66.7.71A1 1 0 0 1 4.34 6.46l-.7-.7a1 1 0 0 1 1.41-1.42ZM10 6a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 10a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1Zm4.95-1.66.7.7a1 1 0 0 1-1.41 1.42l-.71-.71a1 1 0 0 1 1.42-1.41Zm-9.9 0a1 1 0 0 1 1.41 1.41l-.7.71a1 1 0 1 1-1.42-1.42l.71-.7Z"/></svg>
+      <svg class="h-5 w-5 dark:hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.29 12.23A7 7 0 0 1 7.77 2.71a7.5 7.5 0 1 0 9.52 9.52Z"/></svg>
+    </button>
+  </div>
+
+  <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 pb-3 text-xs">
+    <span id="backend" class="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-1 font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+      <span class="h-1.5 w-1.5 rounded-full bg-slate-400"></span><span id="backend-label">loading…</span>
+    </span>
+    <div id="mode-group" class="hidden items-center rounded-lg border border-slate-300 p-0.5 dark:border-slate-600">
+      <button data-mode="files" class="rounded-md px-2.5 py-1 font-medium">Files</button>
+      <button data-mode="chunks" class="rounded-md px-2.5 py-1 font-medium">Sections</button>
+    </div>
+    <select id="sort" class="rounded-lg border border-slate-300 bg-white px-2 py-1 text-xs dark:border-slate-600 dark:bg-slate-800">
+      <option value="">Relevance</option>
+      <option value="updated_desc">Newest</option>
+      <option value="updated_asc">Oldest</option>
+      <option value="words_desc">Longest</option>
+    </select>
+    <button id="reset" class="rounded-lg border border-slate-300 px-2.5 py-1 font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-700">Reset</button>
+    <span id="stats" class="ms-auto font-mono text-slate-500 tabular-nums dark:text-slate-400"></span>
+  </div>
+</header>
+
+<div class="mx-auto flex max-w-7xl gap-6 px-4 py-6">
+  <aside id="facets" class="hidden w-60 shrink-0 space-y-5 lg:block"></aside>
+  <main class="min-w-0 flex-1">
+    <div id="active" class="mb-3 flex flex-wrap gap-1.5"></div>
+    <div id="results" class="space-y-3"></div>
+    <button id="more" class="mt-4 hidden w-full rounded-lg border border-slate-300 bg-white py-2.5 text-sm font-medium hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:hover:bg-slate-700">Load more</button>
+  </main>
+</div>
+
+<footer class="mx-auto max-w-7xl px-4 pb-10 text-xs text-slate-500 dark:text-slate-400">
+  <p id="footer"></p>
+</footer>
+
+<script src="vendor/minisearch.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="vendor/flowbite.min.js" defer></script>
+</body>
+</html>
